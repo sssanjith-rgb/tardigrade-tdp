@@ -1,12 +1,13 @@
-function make_figures(T, S)
+function make_figures(T, S, outdir)
+if nargin < 3, outdir = '../figures'; end
 % make_figures  Figures, saved to ../figures/
-% Fig 1: per-residue disorder profile heatmap (all 21 proteins)
+% Fig 1: per-residue disorder profile heatmap (all proteins)
 % Fig 2: composite score by family (bar, sorted)
 % Fig 3: validation plot, composite vs LDH activity (family level)
 % Fig 4: pLDDT vs disorder scatter, coloured by family
 % All figures are 300 dpi PNGs. No toolbox calls except basic graphics.
 
-if ~exist('../figures','dir'), mkdir('../figures'); end
+if ~exist(outdir,'dir'), mkdir(outdir); end
 %% Sort by composite, so every figure uses the same ranked order
 [~, order] = sort(S.composite,'descend');
 S2 = S(order,:);
@@ -27,7 +28,7 @@ imagesc(M); colorbar; colormap(parula);
 xlabel('Residue position'); ylabel('Protein (ranked by composite)');
 set(gca,'YTick',1:height(S2),'YTickLabel',cellstr(S2.accession));
 title('Per-residue disorder propensity (9-residue smoothed)');
-saveas(f,'../figures/fig1_disorder_heatmap.png');
+saveas(f, fullfile(outdir, 'fig1_disorder_heatmap.png'));
 close(f);
 
 %% Fig 2 composite ranking bar
@@ -39,7 +40,7 @@ set(gca,'XTick',1:height(S2),'XTickLabel',cellstr(S2.accession),'XTickLabelRotat
 ylabel('Composite vitrification score (z-score mean)');
 title('TDP ranking by composite score');
 yline(0,'--');
-saveas(f,'../figures/fig2_composite_ranking.png');
+saveas(f, fullfile(outdir, 'fig2_composite_ranking.png'));
 close(f);
 
 %% Fig 3 LDH validation, family level only
@@ -60,7 +61,7 @@ xlabel('Composite score (controls plotted at 0 for reference)');
 ylabel('LDH activity after drying and rehydration (%)');
 title('LDH validation, family level (Boothby et al 2017)');
 grid on;
-saveas(f,'../figures/fig3_ldh_validation.png');
+saveas(f, fullfile(outdir, 'fig3_ldh_validation.png'));
 close(f);
 
 %% Fig 4 pLDDT vs disorder, by family
@@ -77,7 +78,7 @@ legend('show','Location','best');
 xlabel('Disorder fraction (P,G,S,E,Q,K,R,A)'); ylabel('AlphaFold mean pLDDT');
 title('Disorder vs AlphaFold confidence, by family');
 grid on;
-saveas(f,'../figures/fig4_plddt_vs_disorder.png');
+saveas(f, fullfile(outdir, 'fig4_plddt_vs_disorder.png'));
 close(f);
 
 %% Fig 6 Track A ranking bar
@@ -93,7 +94,7 @@ set(gca,'XTick',1:height(SA),'XTickLabel',cellstr(SA.accession),'XTickLabelRotat
 ylabel('Track A glass-forming score (z-score mean)');
 title('TDP ranking by Track A score');
 yline(0,'--');
-saveas(f,'../figures/fig6_track_a_ranking.png');
+saveas(f, fullfile(outdir, 'fig6_track_a_ranking.png'));
 close(f);
 
 %% Fig 7 IUPred3 vs disorder, with the 4 missing proteins left out
@@ -110,10 +111,10 @@ if ismember('iupred3_mean', T.Properties.VariableNames)
     end
     hold off;
     xlabel('Disorder fraction (P,G,S,E,Q,K,R,A)'); ylabel('Mean IUPred3');
-    title('IUPred3 vs disorder fraction, 17 proteins');
+    title(sprintf('IUPred3 vs disorder fraction, %d proteins', sum(m7)));
     grid on;
-    saveas(f,'../figures/fig7_iupred3_vs_disorder.png');
+    saveas(f, fullfile(outdir, 'fig7_iupred3_vs_disorder.png'));
     close(f);
 end
-fprintf('Figures saved to ../figures/\n');
+fprintf('Figures saved to %s/\n', outdir);
 end

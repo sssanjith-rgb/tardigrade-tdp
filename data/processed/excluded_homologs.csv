@@ -1,0 +1,13 @@
+accession,family,length,blast_evalue,blast_identity_pct,reason
+A0A1W0X2I1,uncharacterized,204,2.2e-12,43.5,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1W0WT61,uncharacterized,162,1.1e-11,29.9,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1W0X8Y2,other,552,1.9e-07,28.2,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1W0XFE6,other,1185,5.3e-07,31.8,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1W0X7K8,uncharacterized,2282,5.7e-07,32.6,"weak BLAST hit (E-value 1e-12 or weaker); no AlphaFold model, so no pLDDT"
+A0A1W0X7U1,other,3493,5.8e-07,32.6,"weak BLAST hit (E-value 1e-12 or weaker); no AlphaFold model, so no pLDDT"
+A0A1D1W3N7,other,440,2.5e-06,24.2,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1D1UVQ8,other,833,4e-06,31.9,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1D1VTT2,uncharacterized,3446,4.5e-06,28.7,"weak BLAST hit (E-value 1e-12 or weaker); no AlphaFold model, so no pLDDT"
+A0A1D1V4J9,uncharacterized,558,6.5e-06,30.3,weak BLAST hit (E-value 1e-12 or weaker)
+A0A1D1V6W4,uncharacterized,1083,7.5e-06,30.3,weak BLAST hit (E-value 1e-12 or weaker)
+A0A9X6NJ60,other,297,8.8e-06,25.1,weak BLAST hit (E-value 1e-12 or weaker)
