@@ -1,0 +1,47 @@
+Hit	DB	Accession	Description	Organism	Length	Score(Bits)	Identities(%)	Positives(%)	E()
+1	SP	P0CU43	Cytosolic-abundant heat soluble protein 77580 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 77580 PE=2 SV=1	Hypsibius exemplaris	224	1110	100.0	100.0	2.8e-156
+2	SP	P0CU44	Cytosolic-abundant heat soluble protein 77611 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 77611 PE=2 SV=1	Hypsibius exemplaris	224	1107	99.6	100.0	8.1e-156
+3	TR	A0A1D1W6J1	CAHS16 OS=Ramazzottius varieornatus OX=947166 GN=RvY_18645-1 PE=4 SV=1	Ramazzottius varieornatus	228	777	71.8	85.9	1.7e-105
+4	SP	P0CU51	Cytosolic-abundant heat soluble protein 107838 OS=Paramacrobiotus richtersi OX=697321 GN=CAHS 107838 PE=3 SV=1	Paramacrobiotus richtersi	229	615	59.2	78.6	7.4e-81
+5	TR	A0A1W0WE44	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_12322 PE=4 SV=1	Hypsibius exemplaris	221	599	56.0	74.8	1.5e-78
+6	SP	P0CU52	Cytosolic-abundant heat soluble protein 106094 OS=Paramacrobiotus richtersi OX=697321 GN=CAHS 106094 PE=3 SV=1	Paramacrobiotus richtersi	227	570	56.1	73.2	4.7e-74
+7	TR	A0A1D1UP25	CAHS4 OS=Ramazzottius varieornatus OX=947166 GN=RvY_00868-1 PE=4 SV=1	Ramazzottius varieornatus	224	551	54.5	70.1	3.2e-71
+8	SP	P0CU50	Cytosolic-abundant heat soluble protein 94063 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 94063 PE=1 SV=2	Hypsibius exemplaris	227	544	48.0	72.2	4.1e-70
+9	SP	P0CU45	Cytosolic-abundant heat soluble protein 94205 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 94205 PE=2 SV=2	Hypsibius exemplaris	227	538	47.6	71.8	3.3e-69
+10	SP	J7MDG6	Cytosolic-abundant heat soluble protein 2 OS=Ramazzottius varieornatus OX=947166 GN=CAHS2 PE=1 SV=1	Ramazzottius varieornatus	216	519	52.6	74.0	1.8e-66
+11	TR	A0A1D1UQN2	CAHS8 OS=Ramazzottius varieornatus OX=947166 GN=RvY_03957-1 PE=4 SV=1	Ramazzottius varieornatus	222	511	48.4	70.4	3.4e-65
+12	SP	P0CU46	Cytosolic-abundant heat soluble protein 86272 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 86272 PE=2 SV=2	Hypsibius exemplaris	237	509	51.7	70.6	1.1e-64
+13	TR	A0A1W0X224	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04449 PE=4 SV=1	Hypsibius exemplaris	227	499	50.5	71.6	2.6e-63
+14	SP	J7M799	Cytosolic-abundant heat soluble protein 1 OS=Ramazzottius varieornatus OX=947166 GN=CAHS1 PE=1 SV=1	Ramazzottius varieornatus	237	486	49.0	70.6	3.3e-61
+15	TR	A0A1D1VNN8	CAHS12 OS=Ramazzottius varieornatus OX=947166 GN=RvY_13011-1 PE=4 SV=1	Ramazzottius varieornatus	297	489	49.3	69.1	6.9e-61
+16	TR	A0A1D1UM97	CAHS6 OS=Ramazzottius varieornatus OX=947166 GN=RvY_01096-1 PE=4 SV=1	Ramazzottius varieornatus	243	476	47.1	66.7	1.3e-59
+17	TR	A0A1W0WYK1	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_05814 PE=4 SV=1	Hypsibius exemplaris	287	465	47.6	64.3	2.1e-57
+18	TR	A0A1W0X248	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04448 PE=4 SV=1	Hypsibius exemplaris	210	449	49.7	69.4	5.6e-56
+19	TR	A0A1D1VRJ6	CAHS13 OS=Ramazzottius varieornatus OX=947166 GN=RvY_14505 PE=4 SV=1	Ramazzottius varieornatus	198	430	48.4	67.4	2.9e-53
+20	TR	A0A1D1VS35	CAHS10 OS=Ramazzottius varieornatus OX=947166 GN=RvY_12093-0 PE=4 SV=1	Ramazzottius varieornatus	221	418	46.0	63.6	3.7e-51
+21	TR	A0A1D1UPC3	CAHS5 OS=Ramazzottius varieornatus OX=947166 GN=RvY_00945-1 PE=4 SV=1	Ramazzottius varieornatus	261	399	41.8	65.2	8.4e-48
+22	TR	A0A1W0X1Q9	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04607 PE=4 SV=1	Hypsibius exemplaris	288	396	38.5	60.6	4.8e-47
+23	TR	A0A1D1UMG9	CAHS7 OS=Ramazzottius varieornatus OX=947166 GN=RvY_03280-1 PE=4 SV=1	Ramazzottius varieornatus	268	360	39.4	62.0	6.9e-42
+24	TR	A0A1D1VA35	CAHS9 OS=Ramazzottius varieornatus OX=947166 GN=RvY_07296-1 PE=4 SV=1	Ramazzottius varieornatus	308	331	39.0	63.6	3.6e-37
+25	TR	A0A1W0X234	Glutathione S-transferase C-terminal domain-containing protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04447 PE=4 SV=1	Hypsibius exemplaris	323	320	51.6	71.0	2.1e-35
+26	SP	P0CU47	Cytosolic-abundant heat soluble protein 89226 OS=Hypsibius exemplaris OX=2072580 GN=CAHS 89226 PE=3 SV=2	Hypsibius exemplaris	414	259	38.4	57.9	4.9e-26
+27	SP	J7M3T1	Cytosolic-abundant heat soluble protein 3 OS=Ramazzottius varieornatus OX=947166 GN=CAHS3 PE=1 SV=1	Ramazzottius varieornatus	303	251	36.2	57.8	1.6e-25
+28	TR	A0A1D1VMX5	CAHS11 OS=Ramazzottius varieornatus OX=947166 GN=RvY_12773-1 PE=4 SV=1	Ramazzottius varieornatus	403	231	33.2	51.0	3.6e-22
+29	TR	A0A1D1VZY1	CAHS14 OS=Ramazzottius varieornatus OX=947166 GN=RvY_16824-1 PE=4 SV=1	Ramazzottius varieornatus	413	231	36.2	61.1	3.9e-22
+30	TR	A0A1W0X2E6	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04554 PE=4 SV=1	Hypsibius exemplaris	68	211	63.6	77.3	5e-22
+31	TR	A0A1D1W0X5	CAHS15 OS=Ramazzottius varieornatus OX=947166 GN=RvY_16825-1 PE=4 SV=1	Ramazzottius varieornatus	527	214	38.0	56.2	1.2e-19
+32	TR	A0A1W0X2I1	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_04553 PE=4 SV=1	Hypsibius exemplaris	204	154	43.5	73.9	2.2e-12
+33	TR	A0A1W0WT61	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_07586 PE=4 SV=1	Hypsibius exemplaris	162	147	29.9	49.7	1.1e-11
+34	TR	A0A1W0X8Y2	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 8 OS=Hypsibius exemplaris OX=2072580 GN=BV898_02503 PE=4 SV=1	Hypsibius exemplaris	552	121	28.2	53.4	1.9e-07
+35	TR	A0A1W0XFE6	Sulfotransferase 1C4 OS=Hypsibius exemplaris OX=2072580 GN=BV898_00328 PE=3 SV=1	Hypsibius exemplaris	1185	118	31.8	51.9	5.3e-07
+36	TR	A0A1W0X7K8	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_02603 PE=4 SV=1	Hypsibius exemplaris	2282	118	32.6	58.9	5.7e-07
+37	TR	A0A1W0X7U1	FH1/FH2 domain-containing protein 3 OS=Hypsibius exemplaris OX=2072580 GN=BV898_02603 PE=4 SV=1	Hypsibius exemplaris	3493	118	32.6	58.9	5.8e-07
+38	TR	A0A1W0WK96	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_10311 PE=4 SV=1	Hypsibius exemplaris	74	106	42.9	67.3	9.9e-07
+39	TR	A0A1W0WK44	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_10310 PE=4 SV=1	Hypsibius exemplaris	76	104	37.9	57.6	2e-06
+40	TR	A0A1D1W3N7	RRM domain-containing protein OS=Ramazzottius varieornatus OX=947166 GN=RvY_17859 PE=4 SV=1	Ramazzottius varieornatus	440	112	24.2	42.2	2.5e-06
+41	TR	A0A1D1UVQ8	Serine/arginine-rich splicing factor 2 OS=Ramazzottius varieornatus OX=947166 GN=RvY_04675-1 PE=4 SV=1	Ramazzottius varieornatus	833	111	31.9	52.9	4e-06
+42	TR	A0A1W0X5J2	Uncharacterized protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_03289 PE=4 SV=1	Hypsibius exemplaris	99	103	35.9	56.4	4.5e-06
+43	TR	A0A1D1VTT2	Uncharacterized protein OS=Ramazzottius varieornatus OX=947166 GN=RvY_15127-1 PE=4 SV=1	Ramazzottius varieornatus	3446	111	28.7	52.8	4.5e-06
+44	TR	A0A1D1V4J9	Uncharacterized protein OS=Ramazzottius varieornatus OX=947166 GN=RvY_08060 PE=4 SV=1	Ramazzottius varieornatus	558	109	30.3	47.7	6.5e-06
+45	TR	A0A1D1V6W4	Uncharacterized protein OS=Ramazzottius varieornatus OX=947166 GN=RvY_08060 PE=4 SV=1	Ramazzottius varieornatus	1083	109	30.3	47.7	7.5e-06
+46	TR	A0A9X6NJ60	Myb/SANT-like DNA-binding domain-containing protein OS=Hypsibius exemplaris OX=2072580 GN=BV898_19491 PE=4 SV=1	Hypsibius exemplaris	297	107	25.1	47.3	8.8e-06

@@ -1,0 +1,6 @@
+group,ldh_activity_pct,source
+LDH alone,0.5,"Boothby et al 2017 Fig 6C, <1%"
+Trehalose,10,"Boothby et al 2017, order of magnitude below CAHS at sufficient concentration"
+BSA,10,"Boothby et al 2017, order of magnitude below CAHS at sufficient concentration"
+CAHS D/G (Hypsibius CAHS family),100,"Boothby et al 2017 Fig 6C, 100% at sufficient concentration; Piszkiewicz et al 2019"
+Yeast + CAHS (desiccation survival),100,"Boothby et al 2017, >100-fold increase vs control; alpha-synuclein disordered control did not protect"

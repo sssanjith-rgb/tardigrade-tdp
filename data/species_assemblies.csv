@@ -1,0 +1,11 @@
+species,accession,type,source
+Ramazzottius varieornatus,GCA_001949185.1,genome,Yoshida et al 2017 / Hashimoto et al 2016
+Hypsibius exemplaris,GCA_002082055.1,genome,Yoshida et al 2017
+Paramacrobiotus metropolitanus,GCF_019649055.1,genome,"Dicer paper 2025, NCBI"
+Paramacrobiotus richtersi,GFGY00000000.1,transcriptome,GenBank TSA
+Paramacrobiotus fairbanksi,GKQV00000000.1,transcriptome,GenBank TSA
+Richtersius coronifer,PRJNA475961,transcriptome,SRA
+Acutuncus antarcticus,GKQX00000000.1,transcriptome,GenBank TSA
+Milnesium tardigradum,GFGZ00000000.1,transcriptome,GenBank TSA
+Echiniscus testudo,PRJNA669587,transcriptome,SRA
+Echiniscoides sigismundi,PRJNA357357,transcriptome,SRA
