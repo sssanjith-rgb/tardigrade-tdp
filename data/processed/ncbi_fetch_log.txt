@@ -1,0 +1,57 @@
+NCBI BLAST homolog fetch log, 2026-11-30
+BLASTp RID GV55DKW2014, CAHS D query P0CU43 (224 aa), tardigrade nr, E-value 1e-5
+Source: data/processed/blast_homologs.json (131 hits)
+
+Counts at each stage:
+  131 hits total
+  120 new (11 already in the curated 21: P0CU43, P0CU44, P0CU51, P0CU52, P0CU50, P0CU45, P0CU46, J7MDG6, J7M799, P0CU47, J7M3T1)
+  115 strong (E-value < 1e-12); 5 weak (E-value >= 1e-12) excluded
+  110 after fragment filter (5 strong hits under 100 aa excluded: WBQ85731 63, WBQ85729 73, WBQ85715 86, OQV21656 68, WBQ85699 66)
+  109 after removing OQV21545 (9 consecutive X residues, positions 179-187)
+  Sequences fetched for all 110 candidates via NCBI efetch (protein db, batched); every returned length matched the BLAST hit len exactly.
+
+UniProt mapping (needed for AlphaFold and IUPred3, both UniProt-keyed):
+  The UniProt ID mapping API returned 0 of 95 GenBank and 0 of 13 RefSeq accessions, so the UniProt
+  search API was used instead (it indexes cross-references). It found a UniProt entry for 20 of 109.
+  Each mapping was verified by comparing the UniProt entry sequence to the NCBI efetch sequence.
+  18 mappings verified identical and are DUPLICATES of the UniProt expanded set (the 18 strong
+  homologs from the UniProt BLAST run, same proteins under GenBank accessions):
+    GAV09045=A0A1D1W6J1, OQV13470=A0A1W0WE44, GAU88113=A0A1D1UP25, OQV21547=A0A1W0X224,
+    GAV02446=A0A1D1VNN8, GAU91761=A0A1D1UQN2, GAU88387=A0A1D1UM97, OQV21546=A0A1W0X248,
+    OQV20263=A0A1W0WYK1, GAV04192=A0A1D1VRJ6, GAU88203=A0A1D1UPC3, GAV01369=A0A1D1VS35,
+    OQV21398=A0A1W0X1Q9, GAU90929=A0A1D1UMG9, GAU95723=A0A1D1VA35, GAV06915=A0A1D1VZY1,
+    GAV02176=A0A1D1VMX5, GAV06916=A0A1D1W0X5
+  1 mapping did not verify: OQV21654, closest match P0CU45, but the NCBI sequence is 239 aa
+    against P0CU45 at 227 aa (they share the first 40 residues, then diverge), so it is a
+    distinct protein with no verified UniProt entry. Excluded.
+  1 candidate is a duplicate of the curated 21: 9RKP_A is PDB 9RKP chain A, which maps to
+    P0CU50 (already in the 21). Excluded.
+  89 candidates have no UniProt entry at all (confirmed by accession search and, for the
+    WBQ CAHS 8a/8b proteins, by protein-name plus organism search, both empty). These are
+    mostly CAHS 8 proteins from Macrobiotus, Acutuncus and Paramacrobiotus species whose
+    proteins were never imported into UniProtKB. With no UniProt entry there is no
+    AlphaFold model and no pLDDT, so they cannot be scored. Excluded, not guessed.
+
+Scorable new homologs: 1
+  P0CU48 (CAHS6_HYPEX, Hypsibius exemplaris, 227 aa). NOTE: this UniProt entry is
+  DELETED from Swiss-Prot (entryType Inactive), which is why rest.uniprot.org returns
+  an empty record for it. Its AlphaFold model still exists (AF-P0CU48-F1-model_v6.pdb,
+  227 CA atoms, all-atom pLDDT mean 71.665, max IDR stretch 17) and its IUPred3 scores
+  were returned for a sequence matching the NCBI sequence exactly (mean 0.6737).
+  Closest known protein is P0CU50 at 99.6% identity, a near-identical paralog like the
+  P0CU50/P0CU45 pair already in the 21. It is a real protein with verified data, so it
+  is included, flagged as a deleted UniProt entry.
+
+Final MATLAB set: 21 curated + 1 new (P0CU48) = 22 proteins.
+Excluded total: 119 (5 weak, 5 fragments, 1 non-standard AAs, 18 duplicates of the
+UniProt expanded set, 1 duplicate of P0CU50, 1 unverified, 88 no UniProt entry).
+119 excluded + 1 scored = 120 new homologs, all accounted for, none missing.
+
+Files written:
+  data/processed/ncbi_homologs.csv (109 rows, the candidates)
+  data/processed/ncbi_excluded_homologs.csv (119 rows, every excluded homolog with its reason)
+  data/ncbi_proteins.csv, data/ncbi_plddt.csv (22 rows each)
+  data/processed/ncbi_max_idr_stretch.csv, data/processed/ncbi_iupred3_means.csv (22 rows each)
+  data/processed/plddt_per_residue_ncbi.csv, data/processed/iupred3_per_residue_ncbi.csv (227 rows each, P0CU48 only)
+  data/raw/ncbi_homologs_fasta/ (110 FASTA files)
+  data/raw/alphafold_pdb/AF-P0CU48-F1-model_v6.pdb (the only new AlphaFold model; the 18 duplicates' PDBs were already there from the UniProt run)

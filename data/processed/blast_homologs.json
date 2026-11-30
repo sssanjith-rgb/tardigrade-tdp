@@ -1,0 +1,4343 @@
+{
+  "BlastOutput2": {
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1e-05,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "entrez_query": "txid42241[Organism]",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_7926297",
+          "query_title": "unnamed protein product",
+          "query_len": 224,
+          "query_masking": [
+            {
+              "from": 3,
+              "to": 12
+            },
+            {
+              "from": 19,
+              "to": 28
+            },
+            {
+              "from": 198,
+              "to": 217
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "sp|P0CU43.1|",
+                  "accession": "P0CU43",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 77580; Short=CAHS 77580; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 77580; Short=TDP CAHS 77580 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                },
+                {
+                  "id": "gb|OQV18383.1|",
+                  "accession": "OQV18383",
+                  "title": "hypothetical protein BV898_07587 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 224,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 358.221,
+                  "score": 918,
+                  "evalue": 7.76214e-127,
+                  "identity": 224,
+                  "positive": 224,
+                  "query_from": 1,
+                  "query_to": 224,
+                  "hit_from": 1,
+                  "hit_to": 224,
+                  "align_len": 224,
+                  "gaps": 0,
+                  "qseq": "MSNyqqessyqysDRSNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMeaaagsthsgsssvavseseKFQTNN",
+                  "hseq": "MSNYQQESSYQYSDRSNNGQQQEQQEKKEVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMEAAAGSTHSGSSSVAVSESEKFQTNN",
+                  "midline": "MSNYQQESSYQYSDRSNNGQQQEQQEKKEVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMEAAAGSTHSGSSSVAVSESEKFQTNN"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "sp|P0CU44.1|",
+                  "accession": "P0CU44",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 77611; Short=CAHS 77611; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 77611; Short=TDP CAHS 77611 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 224,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 357.066,
+                  "score": 915,
+                  "evalue": 3.02151e-126,
+                  "identity": 223,
+                  "positive": 224,
+                  "query_from": 1,
+                  "query_to": 224,
+                  "hit_from": 1,
+                  "hit_to": 224,
+                  "align_len": 224,
+                  "gaps": 0,
+                  "qseq": "MSNyqqessyqysDRSNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMeaaagsthsgsssvavseseKFQTNN",
+                  "hseq": "MSNYQQESSYQYSDRSNNGQQQEQQEKKEVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDLEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMEAAAGSTHSGSSSVAVSESEKFQTNN",
+                  "midline": "MSNYQQESSYQYSDRSNNGQQQEQQEKKEVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRD+EAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMEAAAGSTHSGSSSVAVSESEKFQTNN"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|WBQ85724.1|",
+                  "accession": "WBQ85724",
+                  "title": "CAHS 8a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                },
+                {
+                  "id": "gb|WBQ85725.1|",
+                  "accession": "WBQ85725",
+                  "title": "CAHS 8a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                }
+              ],
+              "len": 228,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 278.485,
+                  "score": 711,
+                  "evalue": 2.87008e-95,
+                  "identity": 138,
+                  "positive": 151,
+                  "query_from": 34,
+                  "query_to": 197,
+                  "hit_from": 48,
+                  "hit_to": 211,
+                  "align_len": 164,
+                  "gaps": 0,
+                  "qseq": "SYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "SYTHTDVKVGLPNLPAPFISTSVGLAQELVGEGFQASVSRISGASGELEVRDTEQQTEEARRDEEAKFREQEILSKQFERELERKTEAYRKQQEIETEKIRKELEKQHLRDVEFRKELVEQAIENQKRQIDLEARYAKKYLERERSKARSILDNSKFHTDIQVN",
+                  "midline": "SYTHTDVKV +PNL APFIS+S GLAQELVGEGFQASVSRI+GASGEL V DTE +TEEARRD EAK REQE+LS+QFE+ELERKTEAYRKQQE+ETEKIRKELEKQHLRDVEFRKEL+EQ IENQKRQIDLEARYAKK LERER+K + +L+ SKFHTDIQVN"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "dbj|GAV09045.1|",
+                  "accession": "GAV09045",
+                  "title": "CAHS16 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 228,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 268.085,
+                  "score": 684,
+                  "evalue": 4.89438e-91,
+                  "identity": 134,
+                  "positive": 151,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 33,
+                  "hit_to": 201,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VEHSSFTHTDVKVNLPHIPAPFISTSAGLAQELVGEGFQASVSRITGASNELHVEETEQQSEEVRRDNIAKQHEIEQLNKQFERELERKTELYRKQQEVETERIRKELEKQHLRDVEFRKELVEQTIEQQKKMIDLEARYAKKELERERQKARQTLERAKFHTDIQVNM",
+                  "midline": "VEHSS+THTDVKVN+P++ APFIS+SAGLAQELVGEGFQASVSRITGAS EL V +TE ++EE RRD  AK  E E L++QFE+ELERKTE YRKQQEVETE+IRKELEKQHLRDVEFRKEL+EQTIE QK+ IDLEARYAKKELERER K ++ LER+KFHTDIQVNM"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|WBQ85735.1|",
+                  "accession": "WBQ85735",
+                  "title": "CAHS 8b [Macrobiotus joannae]",
+                  "taxid": 947161,
+                  "sciname": "Macrobiotus joannae"
+                }
+              ],
+              "len": 245,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 243.047,
+                  "score": 619,
+                  "evalue": 5.1551e-81,
+                  "identity": 120,
+                  "positive": 143,
+                  "query_from": 32,
+                  "query_to": 197,
+                  "hit_from": 34,
+                  "hit_to": 199,
+                  "align_len": 166,
+                  "gaps": 0,
+                  "qseq": "HSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "HTSYTHTEVKAPLMNLPTPFISSSMGLAQQLVGEGFQASMSRISGASEEFMVGDFPEIEEEARKDCDAKQREQDLMAQMFEKELQRKTEAYRKQQEIETERIRKELEKQHLRDVEFRKELMEQAIENQKRQIELEAKYAKKELERERLRARMTLDKSKFHTDIRVS",
+                  "midline": "H+SYTHT+VK  + NL  PFISSS GLAQ+LVGEGFQAS+SRI+GAS E  V D     EEAR+D +AK REQ+L+++ FEKEL+RKTEAYRKQQE+ETE+IRKELEKQHLRDVEFRKELMEQ IENQKRQI+LEA+YAKKELERER + +  L++SKFHTDI+V+"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|WBQ85737.1|",
+                  "accession": "WBQ85737",
+                  "title": "CAHS 8b [Macrobiotus polonicus]",
+                  "taxid": 798217,
+                  "sciname": "Macrobiotus polonicus"
+                }
+              ],
+              "len": 226,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 239.965,
+                  "score": 611,
+                  "evalue": 4.63495e-80,
+                  "identity": 120,
+                  "positive": 144,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 29,
+                  "hit_to": 197,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VKQSSYTHTEVKAPLMNLPTPFISTSLGLAEQLVGEGFQASIARISGASEELLVGDFPQLEEEMRRDVEAKQREQDQLAQMFEKELQRKTEAYRKQQEIETERIRKELEKQHLRDVEFRKELMEQAIENQKRQIELEAKYAKKDLERERVRARLTLDQSKFHTDISVSM",
+                  "midline": "V+ SSYTHT+VK  + NL  PFIS+S GLA++LVGEGFQAS++RI+GAS EL V D     EE RRD+EAK REQ+ L++ FEKEL+RKTEAYRKQQE+ETE+IRKELEKQHLRDVEFRKELMEQ IENQKRQI+LEA+YAKK+LERER + +  L++SKFHTDI V+M"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gb|WBQ85738.1|",
+                  "accession": "WBQ85738",
+                  "title": "CAHS 8a [Macrobiotus joannae]",
+                  "taxid": 947161,
+                  "sciname": "Macrobiotus joannae"
+                }
+              ],
+              "len": 216,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 238.81,
+                  "score": 608,
+                  "evalue": 1.01649e-79,
+                  "identity": 120,
+                  "positive": 144,
+                  "query_from": 30,
+                  "query_to": 197,
+                  "hit_from": 32,
+                  "hit_to": 199,
+                  "align_len": 168,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "VKHSSYTHTEVKAPLMNLPTPFISTSIGLAQQLIGEGFQASVARISGASEEYLVGEFPQIDEEARKDNEAKQREQELTAQMFEKELQRKTEAYRKQQEIETERIRKELEKQHLRDVDFRKELMEQAIENQKRQIELEAKYAKKELERERLRARLTLDKSKFHTDIRVS",
+                  "midline": "V+HSSYTHT+VK  + NL  PFIS+S GLAQ+L+GEGFQASV+RI+GAS E  V +     EEAR+D EAK REQEL ++ FEKEL+RKTEAYRKQQE+ETE+IRKELEKQHLRDV+FRKELMEQ IENQKRQI+LEA+YAKKELERER + +  L++SKFHTDI+V+"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gb|WBQ85727.1|",
+                  "accession": "WBQ85727",
+                  "title": "CAHS 8d [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 220,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 231.876,
+                  "score": 590,
+                  "evalue": 5.85208e-77,
+                  "identity": 120,
+                  "positive": 148,
+                  "query_from": 18,
+                  "query_to": 198,
+                  "hit_from": 9,
+                  "hit_to": 189,
+                  "align_len": 181,
+                  "gaps": 0,
+                  "qseq": "NGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NGQHQEVCERSEVQQTSYMQSSVKVPFMNLPTPFISTSAVLAQDLVGEGFQASISRITGISDQMESVENPQLDEEARRDLEAKQREQDTLARQYQTELERKTEAYRKAQEVEVEKIRKELEKQHLRDVEFRKEVVEMAIENQKKQIDLESRYAKKEMDRERMRARQMLEQQKFHSDIQVNM",
+                  "midline": "NGQ QE  E+ EV+ +SY  + VKV   NL  PFIS+SA LAQ+LVGEGFQAS+SRITG S ++  ++     EEARRD+EAK REQ+ L+RQ++ ELERKTEAYRK QEVE EKIRKELEKQHLRDVEFRKE++E  IENQK+QIDLE+RYAKKE++RER + +++LE+ KFH+DIQVNM"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|WBQ85736.1|",
+                  "accession": "WBQ85736",
+                  "title": "CAHS 8a [Macrobiotus polonicus]",
+                  "taxid": 798217,
+                  "sciname": "Macrobiotus polonicus"
+                }
+              ],
+              "len": 225,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 221.861,
+                  "score": 564,
+                  "evalue": 5.65419e-73,
+                  "identity": 114,
+                  "positive": 135,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 28,
+                  "hit_to": 196,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VRQSSYICTEVTAPLMNLPTPYISTSLGLAEQLVGEGFQTSIARISGASEELLVGNFPQLEEEIRRDAEAKQLEQEQLTQMFEKELCRKTEAYRKQQEIETERIRRELEKHHLRDVEFRKELMEQAIENQKRQIELEAKYAKKELERERVRARLTLDRSKFHADIRVNM",
+                  "midline": "V  SSY  T+V   + NL  P+IS+S GLA++LVGEGFQ S++RI+GAS EL V +     EE RRD EAK  EQE L++ FEKEL RKTEAYRKQQE+ETE+IR+ELEK HLRDVEFRKELMEQ IENQKRQI+LEA+YAKKELERER + +  L+RSKFH DI+VNM"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gb|WBQ85740.1|",
+                  "accession": "WBQ85740",
+                  "title": "CAHS 8a [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 223,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 218.009,
+                  "score": 554,
+                  "evalue": 1.87656e-71,
+                  "identity": 113,
+                  "positive": 142,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 47,
+                  "hit_to": 215,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VQHSSYTHTEVKAPLYNLPSPFISTSLHLAKQLIGEGFQASIARFSGQSEEASVEDFPELEEEARKDYEAKQREQEMLAQLFQKELERKTDAYRKQQEIETERIRKELEKQHFRDVEFRKELTEQAVENQRRQIELEAKYAKKELERERRRARNILEKSKFHTDIHVSF",
+                  "midline": "V+HSSYTHT+VK  + NL +PFIS+S  LA++L+GEGFQAS++R +G S E +V D     EEAR+D EAK REQE+L++ F+KELERKT+AYRKQQE+ETE+IRKELEKQH RDVEFRKEL EQ +ENQ+RQI+LEA+YAKKELERER + + +LE+SKFHTDI V+ "
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gb|WBQ85741.1|",
+                  "accession": "WBQ85741",
+                  "title": "CAHS 8a [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 215,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 217.624,
+                  "score": 553,
+                  "evalue": 1.88472e-71,
+                  "identity": 113,
+                  "positive": 142,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 47,
+                  "hit_to": 215,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VQHSSYTHTEVKAPLYNLPSPFISTSLHLAKQLIGEGFQASIARFSGQSEEASVEDFPELEEEARKDYEAKQREQEMLAQLFQKELERKTDAYRKQQEIETERIRKELEKQHFRDVEFRKELTEQAVENQRRQIELEAKYAKKELERERRRARNILEKSKFHTDIHVSF",
+                  "midline": "V+HSSYTHT+VK  + NL +PFIS+S  LA++L+GEGFQAS++R +G S E +V D     EEAR+D EAK REQE+L++ F+KELERKT+AYRKQQE+ETE+IRKELEKQH RDVEFRKEL EQ +ENQ+RQI+LEA+YAKKELERER + + +LE+SKFHTDI V+ "
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "sp|P0CU51.1|",
+                  "accession": "P0CU51",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 107838; Short=CAHS 107838; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 107838; Short=TDP CAHS 107838 [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 229,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 215.312,
+                  "score": 547,
+                  "evalue": 2.53021e-70,
+                  "identity": 106,
+                  "positive": 137,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 33,
+                  "hit_to": 200,
+                  "align_len": 169,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "IQQTSYLQSQVKVPLVNLPAPFFSTSFS-AQEILGEGFQASISRISAVSEELSSIEIPELAEEARRDFAAKTREQEMLSANYQKEVERKTEAYRKQQEVEADKIRKELEKQHLRDVEFRKDIVEMAIENQKKMIDVESRYAKKDMDRERVKVRMMLEQQKFHSDIQVNL",
+                  "midline": "++ +SY  + VKV + NL APF S+S   AQE++GEGFQAS+SRI+  S EL+ I+     EEARRD  AK REQE+LS  ++KE+ERKTEAYRKQQEVE +KIRKELEKQHLRDVEFRK+++E  IENQK+ ID+E+RYAKK+++RER KV+ +LE+ KFH+DIQVN+"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "ref|XP_055345131.1|",
+                  "accession": "XP_055345131",
+                  "title": "cytosolic-abundant heat soluble protein 107838-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 213.772,
+                  "score": 543,
+                  "evalue": 1.47041e-69,
+                  "identity": 122,
+                  "positive": 148,
+                  "query_from": 30,
+                  "query_to": 223,
+                  "hit_from": 32,
+                  "hit_to": 224,
+                  "align_len": 194,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNMeaaagsthsgsssvavseseKFQTN",
+                  "hseq": "VEQTSYMQTQIKVPIMKLPTPSIIT-VPLAQELVGEGFQASISRISGVSEEIQIVENAQLEEETRRDYEAKQREQEQLQLAFEKEVEKKTEAYRKQQEIEAEIIRKELEKQHIRDVEFRKELVEHAIENQKRQIDIESRYAKKELERERAKARMMLEKQKFHSDISVNLESHAANTQAGEQLQVVSESEKFQSN",
+                  "midline": "VE +SY  T +KV +  L  P I +   LAQELVGEGFQAS+SRI+G S E+ +++     EE RRD EAK REQE L   FEKE+E+KTEAYRKQQE+E E IRKELEKQH+RDVEFRKEL+E  IENQKRQID+E+RYAKKELERER K + +LE+ KFH+DI VN+E+ A +T +G     VSESEKFQ+N"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "gb|WBQ85728.1|",
+                  "accession": "WBQ85728",
+                  "title": "CAHS 8c [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 179,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 205.297,
+                  "score": 521,
+                  "evalue": 5.37696e-67,
+                  "identity": 108,
+                  "positive": 137,
+                  "query_from": 18,
+                  "query_to": 186,
+                  "hit_from": 9,
+                  "hit_to": 177,
+                  "align_len": 169,
+                  "gaps": 0,
+                  "qseq": "NGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLE",
+                  "hseq": "NGHQQEVRERSEVQQTSYMQSSVKVPFMNLPTPFISTSAVLAQDLVGEGFQASISRITGISDQMESVENPQLDEETRRDIEAKQREQDTLARQYQTELERKTEAYRKAQEVEVEKIRKELEKQHLRDVEFRKQVVEMAIENQKKQIDLESRFAKKEMDRERMRARQMLE",
+                  "midline": "NG QQE +E+ EV+ +SY  + VKV   NL  PFIS+SA LAQ+LVGEGFQAS+SRITG S ++  ++     EE RRD+EAK REQ+ L+RQ++ ELERKTEAYRK QEVE EKIRKELEKQHLRDVEFRK+++E  IENQK+QIDLE+R+AKKE++RER + +++LE"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "ref|XP_055345301.1|",
+                  "accession": "XP_055345301",
+                  "title": "cytosolic-abundant heat soluble protein 107838-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 232,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 206.453,
+                  "score": 524,
+                  "evalue": 7.6654e-67,
+                  "identity": 100,
+                  "positive": 135,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 36,
+                  "hit_to": 203,
+                  "align_len": 169,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "AQQTSYMTSQVKVPMMHLPSPFMSTGFS-AQELIGEGFQASISRISAVSEDMRQLDSPELDEEARKDMAAKQREHDMLTQQYEKEVERKTEAYRKLQEAEADKIRKELEKQHLRDVEFRKDMVEMAIDNQKRQIDLESRYAKKEMDRERTRCRLMLEQQKFHSDISVNL",
+                  "midline": " + +SY  + VKV M +L +PF+S+    AQEL+GEGFQAS+SRI+  S ++  +D+    EEAR+DM AK RE ++L++Q+EKE+ERKTEAYRK QE E +KIRKELEKQHLRDVEFRK+++E  I+NQKRQIDLE+RYAKKE++RER + + +LE+ KFH+DI VN+"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "sp|P0CU52.1|",
+                  "accession": "P0CU52",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 106094; Short=CAHS 106094; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 106094; Short=TDP CAHS 106094 [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 227,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 202.986,
+                  "score": 515,
+                  "evalue": 1.81508e-65,
+                  "identity": 100,
+                  "positive": 130,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 31,
+                  "hit_to": 198,
+                  "align_len": 169,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VQQTSYMQSQVKVPHYNFPTPYFTTSFS-AQELLGEGFQASISRISAVTEDMQSMEIPEFVEEARRDYAAKTRENEMLGQQYEKELERKSEAYRKHQEVEADKIRKELEKQHMRDIEFRKEIAELAIENQKRMIDLECRYAKKDMDRERTKVRMMLEQQKFHSDIQVNL",
+                  "midline": "V+ +SY  + VKV   N   P+ ++S   AQEL+GEGFQAS+SRI+  + ++  ++     EEARRD  AK RE E+L +Q+EKELERK+EAYRK QEVE +KIRKELEKQH+RD+EFRKE+ E  IENQKR IDLE RYAKK+++RER KV+ +LE+ KFH+DIQVN+"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "gb|OQV13470.1|",
+                  "accession": "OQV13470",
+                  "title": "hypothetical protein BV898_12322 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 221,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 201.06,
+                  "score": 510,
+                  "evalue": 9.67858e-65,
+                  "identity": 103,
+                  "positive": 133,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 29,
+                  "hit_to": 196,
+                  "align_len": 169,
+                  "gaps": 2,
+                  "qseq": "EHSSYTHTDVKVNMPNLIAP-FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QHTSYVHTEVKMPM-HLAQPVFMSSSEGLAKELIGEGFHASISRFTGASKEAVIYESPKLAKEAQDDFEGKQREQEQLAQAFEKELERRTEIYRKQAEKESELIRKELEKQHMRDVEFRKELADVAIENQKKQIDIESRYAKRELDRQRQMARESLERSKFQSEIQVNL",
+                  "midline": "+H+SY HT+VK+ M +L  P F+SSS GLA+EL+GEGF AS+SR TGAS E  + ++    +EA+ D E K REQE L++ FEKELER+TE YRKQ E E+E IRKELEKQH+RDVEFRKEL +  IENQK+QID+E+RYAK+EL+R+R   +  LERSKF ++IQVN+"
+                }
+              ]
+            },
+            {
+              "num": 18,
+              "description": [
+                {
+                  "id": "dbj|GAU88113.1|",
+                  "accession": "GAU88113",
+                  "title": "CAHS4 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 224,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 192.586,
+                  "score": 488,
+                  "evalue": 1.86026e-61,
+                  "identity": 100,
+                  "positive": 127,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 35,
+                  "hit_to": 201,
+                  "align_len": 169,
+                  "gaps": 3,
+                  "qseq": "EHSSYTHTDVKVNMPNLIAP-FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QHTSYVHTEVR--MPQLPTPVFMSSSEGLAKELVGEGFHASISRISAGVQNMEIYDSPQLQAEAQRDYEAKMAEQEHLTKIFEKEIARRTELYRKEQEAESEKIRKELEKQHHRDVEFRKELVEAAIEQQKRQLDLESRYAKKELDRQRQMARQALEHSKFDQKIEVTL",
+                  "midline": "+H+SY HT+V+  MP L  P F+SSS GLA+ELVGEGF AS+SRI+     + + D+     EA+RD EAK  EQE L++ FEKE+ R+TE YRK+QE E+EKIRKELEKQH RDVEFRKEL+E  IE QKRQ+DLE+RYAKKEL+R+R   ++ LE SKF   I+V +"
+                }
+              ]
+            },
+            {
+              "num": 19,
+              "description": [
+                {
+                  "id": "sp|P0CU50.2|",
+                  "accession": "P0CU50",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 94063; Short=CAHS 94063; AltName: Full=Cytosolic abundant heat-soluble protein 8; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 94063; Short=TDP CAHS 94063 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                },
+                {
+                  "id": "gb|OQV15590.1|",
+                  "accession": "OQV15590",
+                  "title": "hypothetical protein BV898_10309 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 227,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 187.193,
+                  "score": 474,
+                  "evalue": 2.39064e-59,
+                  "identity": 96,
+                  "positive": 139,
+                  "query_from": 16,
+                  "query_to": 198,
+                  "hit_from": 19,
+                  "hit_to": 202,
+                  "align_len": 184,
+                  "gaps": 1,
+                  "qseq": "SNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NNSGHADVKKQQQQVEHTEFTHTEVKAPLIHPAPPIISTGAAGLAEEIVGQGFTASAARISGGTAEIHLQPSAAMTEEARRDQERYRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIESTIDRQKREVDLEAKMAKRELDREGQLAKEALERSRLATNVEVNF",
+                  "midline": "+N+G    ++++++VEH+ +THT+VK  + +   P IS+ +AGLA+E+VG+GF AS +RI+G + E+ +  + A TEEARRD E   +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E TI+ QKR++DLEA+ AK+EL+RE    K  LERS+  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 20,
+              "description": [
+                {
+                  "id": "sp|P0CU48.1|",
+                  "accession": "P0CU48",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 94205; Short=CAHS 94205; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 94205; Short=TDP CAHS 94205 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 227,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 187.193,
+                  "score": 474,
+                  "evalue": 3.03658e-59,
+                  "identity": 96,
+                  "positive": 139,
+                  "query_from": 16,
+                  "query_to": 198,
+                  "hit_from": 19,
+                  "hit_to": 202,
+                  "align_len": 184,
+                  "gaps": 1,
+                  "qseq": "SNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NNSGHADVKKQQQQVEHTEFTHTEVKAPLIHPAPPIISTGAAGLAEEIVGQGFTASAARISGGTAEVHLQPSAAMTEEARRDQERYRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIESTIDRQKREVDLEAKMAKRELDREGQLAKEALERSRLATNVEVNF",
+                  "midline": "+N+G    ++++++VEH+ +THT+VK  + +   P IS+ +AGLA+E+VG+GF AS +RI+G + E+ +  + A TEEARRD E   +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E TI+ QKR++DLEA+ AK+EL+RE    K  LERS+  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 21,
+              "description": [
+                {
+                  "id": "sp|P0CU45.2|",
+                  "accession": "P0CU45",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 94205; Short=CAHS 94205; AltName: Full=Cytosolic-abundant heat soluble protein a; Short=SAHS-a; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 94205; Short=TDP CAHS 94205 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 227,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 186.808,
+                  "score": 473,
+                  "evalue": 3.3853e-59,
+                  "identity": 96,
+                  "positive": 138,
+                  "query_from": 16,
+                  "query_to": 198,
+                  "hit_from": 19,
+                  "hit_to": 202,
+                  "align_len": 184,
+                  "gaps": 1,
+                  "qseq": "SNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NNSGHADVKKHQQQVEHTEFTHTEVKAPLIHPAPPIISTGAAGLAEEIVGQGFTASAARISGGTAEVHLQPSAAMTEEARRDQERYRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIESTIDRQKREVDLEAKMAKRELDREGQLAKEALERSRLATNVEVNF",
+                  "midline": "+N+G    ++ +++VEH+ +THT+VK  + +   P IS+ +AGLA+E+VG+GF AS +RI+G + E+ +  + A TEEARRD E   +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E TI+ QKR++DLEA+ AK+EL+RE    K  LERS+  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 22,
+              "description": [
+                {
+                  "id": "sp|P0CU46.2|",
+                  "accession": "P0CU46",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 86272; Short=CAHS 86272; AltName: Full=Cytosolic-abundant heat soluble protein b; Short=SAHS-b; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 86272; Short=TDP CAHS 86272 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                },
+                {
+                  "id": "gb|OQV23218.1|",
+                  "accession": "OQV23218",
+                  "title": "hypothetical protein BV898_02951 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 237,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 183.726,
+                  "score": 465,
+                  "evalue": 8.80943e-58,
+                  "identity": 92,
+                  "positive": 125,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 34,
+                  "hit_to": 200,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TNYTHTEIRAPMVNPLPPIISTGAAGLAQEIVGEGFTASATRISGAAATTQVLESQASREQAFKDQEKYSREQASIARAHDKDLEKKTEEYRKTAEAEAEKIRKELEKQHARDVEFRKDLVESAIDRQKREVDLEAKYAKKELEHERELAMNALEQSKMATNVQVQM",
+                  "midline": "++YTHT+++  M N + P IS+ +AGLAQE+VGEGF AS +RI+GA+    V++++A  E+A +D E  +REQ  ++R  +K+LE+KTE YRK  E E EKIRKELEKQH RDVEFRK+L+E  I+ QKR++DLEA+YAKKELE ER      LE+SK  T++QV M"
+                }
+              ]
+            },
+            {
+              "num": 23,
+              "description": [
+                {
+                  "id": "sp|J7MDG6.1|",
+                  "accession": "J7MDG6",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 2; Short=CAHS2; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS2; Short=TDP CAHS2 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|BAM37959.1|",
+                  "accession": "BAM37959",
+                  "title": "cytosolic abundant heat soluble protein 2 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|GAU88204.1|",
+                  "accession": "GAU88204",
+                  "title": "CAHS2 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 216,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 179.874,
+                  "score": 455,
+                  "evalue": 1.33727e-56,
+                  "identity": 92,
+                  "positive": 124,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 25,
+                  "hit_to": 191,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTDVRTNIPNIPAPFISTGVSGLGQQLVGEGFTASAARISGQSSETHVQMTPEMEAEARKDRERYERELQAINERHQRDIEGKTEAYRKQAEQEAERLRKELEKQHQRDIEFRKSLVQGTIENQKRQVELEAQLAKRELDREARLATQALDQSKMATDVQVNF",
+                  "midline": "+SYTHTDV+ N+PN+ APFIS+  +GL Q+LVGEGF AS +RI+G S E  V  T     EAR+D E   RE + ++ + ++++E KTEAYRKQ E E E++RKELEKQH RD+EFRK L++ TIENQKRQ++LEA+ AK+EL+RE     + L++SK  TD+QVN "
+                }
+              ]
+            },
+            {
+              "num": 24,
+              "description": [
+                {
+                  "id": "gb|XJQ68655.1|",
+                  "accession": "XJQ68655",
+                  "title": "CAHS1a [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 216,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 179.874,
+                  "score": 455,
+                  "evalue": 1.50709e-56,
+                  "identity": 92,
+                  "positive": 125,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 24,
+                  "hit_to": 191,
+                  "align_len": 168,
+                  "gaps": 1,
+                  "qseq": "HSSYTHTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NTSYTHTDVRTNIPNIPAPFISTGVSGLGQQLVGEGFTASAARISGQSSETHVQMTPEMEAEARKDRERYERELQAINDRHQRDIEGKTEAYRKQAEQEAERLRKELEKQHQRDIEFRKSLVQGTIENQKRQVELEAQLAKRELDREARLATQALDQSKMATDVQVNF",
+                  "midline": "++SYTHTDV+ N+PN+ APFIS+  +GL Q+LVGEGF AS +RI+G S E  V  T     EAR+D E   RE + ++ + ++++E KTEAYRKQ E E E++RKELEKQH RD+EFRK L++ TIENQKRQ++LEA+ AK+EL+RE     + L++SK  TD+QVN "
+                }
+              ]
+            },
+            {
+              "num": 25,
+              "description": [
+                {
+                  "id": "gb|WBQ85710.1|",
+                  "accession": "WBQ85710",
+                  "title": "CAHS 4a [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 272,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 179.874,
+                  "score": 455,
+                  "evalue": 8.82017e-56,
+                  "identity": 96,
+                  "positive": 127,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 79,
+                  "hit_to": 247,
+                  "align_len": 170,
+                  "gaps": 3,
+                  "qseq": "EHSS-YTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EHSTHYTHSEVKAPVLNPPAPFVVTSASGLAQEIVSEGFSASAARVSGEST-TTVCETAATSKQAAVDRERYEKEQAAIAKQHEKELEKKTEAYRKQAEAEAEKIRKELEKQHARDVEFRKDVLEATIDRQKKEVELEAKFAKKELEHERQLALDALERSKMSTNIEVNF",
+                  "midline": "EHS+ YTH++VK  + N  APF+ +SA GLAQE+V EGF AS +R++G S   TV +T A +++A  D E   +EQ  +++Q EKELE+KTEAYRKQ E E EKIRKELEKQH RDVEFRK+++E TI+ QK++++LEA++AKKELE ER      LERSK  T+I+VN "
+                }
+              ]
+            },
+            {
+              "num": 26,
+              "description": [
+                {
+                  "id": "ref|XP_055338869.1|",
+                  "accession": "XP_055338869",
+                  "title": "cytosolic-abundant heat soluble protein 86272-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 276,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 178.718,
+                  "score": 452,
+                  "evalue": 2.3753e-55,
+                  "identity": 94,
+                  "positive": 124,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 82,
+                  "hit_to": 251,
+                  "align_len": 170,
+                  "gaps": 2,
+                  "qseq": "EHSS-YTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EHSTNYTHTEVKAPVLNPPAPFVVTSASGLAEEIVSEGFSASAARVAGEATATAVCETAASSKQAAVDRERYEREKAAIARQHEKELEKKTESYRKQAEAEAEKIRKELEKQHARDVEFRKDILETTIDRQKKEVELEAKMAKKELEHERQLALEALERSKMATNIEVNF",
+                  "midline": "EHS+ YTHT+VK  + N  APF+ +SA GLA+E+V EGF AS +R+ G +    V +T A +++A  D E   RE+  ++RQ EKELE+KTE+YRKQ E E EKIRKELEKQH RDVEFRK+++E TI+ QK++++LEA+ AKKELE ER      LERSK  T+I+VN "
+                }
+              ]
+            },
+            {
+              "num": 27,
+              "description": [
+                {
+                  "id": "gb|OQV21547.1|",
+                  "accession": "OQV21547",
+                  "title": "hypothetical protein BV898_04449 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 227,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 174.866,
+                  "score": 442,
+                  "evalue": 1.65505e-54,
+                  "identity": 90,
+                  "positive": 121,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 34,
+                  "hit_to": 202,
+                  "align_len": 169,
+                  "gaps": 1,
+                  "qseq": "EH-SSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EHNSSYLHTEVRAPVPNIPPPMMSGSAGLGQALVGEGFQASAARISGGSQEMNIQPSEKLLQEAAMDKERYAREQEAIQNRLQSETERKTEAYRKTAEAEAERIRKELEKQHERDIEFRKDLVQGTIDSQKKQVELGAIMAKRELDREAKLARDALEQSKMATNVEVNF",
+                  "midline": "EH SSY HT+V+  +PN+  P +S SAGL Q LVGEGFQAS +RI+G S E+ +  +E   +EA  D E  AREQE +  + + E ERKTEAYRK  E E E+IRKELEKQH RD+EFRK+L++ TI++QK+Q++L A  AK+EL+RE    +  LE+SK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 28,
+              "description": [
+                {
+                  "id": "gb|XJQ68657.1|",
+                  "accession": "XJQ68657",
+                  "title": "CAHS2a [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 237,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 173.711,
+                  "score": 439,
+                  "evalue": 8.27763e-54,
+                  "identity": 89,
+                  "positive": 122,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 39,
+                  "hit_to": 208,
+                  "align_len": 170,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VVHKEFTHTDIRVPHIDAPPPIIAASAVGLAEEIVGHGFQASAARISGASTEVDMRPSPKLAEEARRDAERYQKEHELINRQAEATLHKKAEEYRHQTEAEAEKIRRELEKQHERDIQFRKDLIDQTIEKQKREVDLEAKMAKRELDREAQLAKEALERSRMATNVEVTL",
+                  "midline": "V H  +THTD++V   +   P I++SA GLA+E+VG GFQAS +RI+GAS E+ +  +    EEARRD E   +E EL++RQ E  L +K E YR Q E E EKIR+ELEKQH RD++FRK+L++QTIE QKR++DLEA+ AK+EL+RE    K  LERS+  T+++V +"
+                }
+              ]
+            },
+            {
+              "num": 29,
+              "description": [
+                {
+                  "id": "dbj|GAV02446.1|",
+                  "accession": "GAV02446",
+                  "title": "CAHS12 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 297,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 174.096,
+                  "score": 440,
+                  "evalue": 2.47649e-53,
+                  "identity": 89,
+                  "positive": 121,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 99,
+                  "hit_to": 265,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEVRAPVIDTAPPIISTGASGMAEQIVGQGFTASAARITGSSADVNIVETAEAREKRMRDEEKYAREQEAINRHADKDLEKKTEAYRKEAEHEAEKIRKALEKQHERDIEFRKEVVGSTIEKQKAEIELEAKRAKAALEHERQLANDALERSKMHTDVQVTM",
+                  "midline": "+SYTHT+V+  + +   P IS+ A G+A+++VG+GF AS +RITG+S ++ +++T    E+  RD E  AREQE ++R  +K+LE+KTEAYRK+ E E EKIRK LEKQH RD+EFRKE++  TIE QK +I+LEA+ AK  LE ER      LERSK HTD+QV M"
+                }
+              ]
+            },
+            {
+              "num": 30,
+              "description": [
+                {
+                  "id": "ref|XP_055357667.1|",
+                  "accession": "XP_055357667",
+                  "title": "cytosolic-abundant heat soluble protein 86272-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 263,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 173.326,
+                  "score": 438,
+                  "evalue": 2.59766e-53,
+                  "identity": 92,
+                  "positive": 123,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 49,
+                  "hit_to": 218,
+                  "align_len": 170,
+                  "gaps": 2,
+                  "qseq": "EHSSYTHTDVKVNMPNLIAP--FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "ENVSYTYTDVRTPQINPPAPVLIISSAAGLAQEIVGEGFSASAARVTGASPQVTVTETLTSQEKYLREQENYRKEQEALVRKYERAVEKMNEEYRKKTEQEAEKIRKEMEKQHERDIEFRKELMEKAIERQKEEIALEAKYARKELERQREMAMEALDKTKKQADVQVNL",
+                  "midline": "E+ SYT+TDV+    N  AP   ISS+AGLAQE+VGEGF AS +R+TGAS ++TV +T    E+  R+ E   +EQE L R++E+ +E+  E YRK+ E E EKIRKE+EKQH RD+EFRKELME+ IE QK +I LEA+YA+KELER+R      L+++K   D+QVN+"
+                }
+              ]
+            },
+            {
+              "num": 31,
+              "description": [
+                {
+                  "id": "gb|XJQ68661.1|",
+                  "accession": "XJQ68661",
+                  "title": "CAHS1b [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 225,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 171.785,
+                  "score": 434,
+                  "evalue": 3.32544e-53,
+                  "identity": 88,
+                  "positive": 124,
+                  "query_from": 31,
+                  "query_to": 197,
+                  "hit_from": 32,
+                  "hit_to": 199,
+                  "align_len": 168,
+                  "gaps": 1,
+                  "qseq": "EHSSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "QNTSYTHTDVRTNVPNVPPPVISTSAAGLSEQMVGQGFTASAARVSGQSTEAHVQMTPEMEAEARKDREKYERELEAINQRHQKDIEGKTEAYRKQAEAEAERLRRELEKQHQRDVEFRKSLVQGTIDNQKKQVELEAMMAKRELDREAKLAQDALEKSKMATDAQVT",
+                  "midline": "+++SYTHTDV+ N+PN+  P IS+SA GL++++VG+GF AS +R++G S E  V  T     EAR+D E   RE E ++++ +K++E KTEAYRKQ E E E++R+ELEKQH RDVEFRK L++ TI+NQK+Q++LEA  AK+EL+RE    +  LE+SK  TD QV "
+                }
+              ]
+            },
+            {
+              "num": 32,
+              "description": [
+                {
+                  "id": "dbj|GAU91761.1|",
+                  "accession": "GAU91761",
+                  "title": "CAHS8 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 222,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 170.629,
+                  "score": 431,
+                  "evalue": 6.35944e-53,
+                  "identity": 88,
+                  "positive": 124,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 29,
+                  "hit_to": 197,
+                  "align_len": 169,
+                  "gaps": 1,
+                  "qseq": "EHSSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QNTSYTHTDVRTNVPNVPPPVISTSAAGLSEQMVGQGFTASAARVSGQSTEAHVQMTPEMEAEARKDRERYERELEAINQRHQKDIEGKTEAYRKQAEAEAERLRRELEKQHQRDVEFRKSLVQGTIDNQKKQVELEAMMAKRELDREAKLAQDALEKSKMATDAQVTF",
+                  "midline": "+++SYTHTDV+ N+PN+  P IS+SA GL++++VG+GF AS +R++G S E  V  T     EAR+D E   RE E ++++ +K++E KTEAYRKQ E E E++R+ELEKQH RDVEFRK L++ TI+NQK+Q++LEA  AK+EL+RE    +  LE+SK  TD QV  "
+                }
+              ]
+            },
+            {
+              "num": 33,
+              "description": [
+                {
+                  "id": "gb|WBQ85711.1|",
+                  "accession": "WBQ85711",
+                  "title": "CAHS 4a [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 280,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 172.555,
+                  "score": 436,
+                  "evalue": 7.27184e-53,
+                  "identity": 89,
+                  "positive": 120,
+                  "query_from": 33,
+                  "query_to": 196,
+                  "hit_from": 89,
+                  "hit_to": 253,
+                  "align_len": 165,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "SHYTHTEVKAPVLNPPAPFVVTSASGLAQEIVSEGFSASAARVSGESTTTLIHESAASSKQAAVDAEKYEREKAAIAKQHEKELEKKTESYRKQAEAEAEKIRKELEKQHARDVEFRKDIVESTIERQKKEVELEAKMAKKELEHEKKLAMDALEHSKMSTNIEV",
+                  "midline": "S YTHT+VK  + N  APF+ +SA GLAQE+V EGF AS +R++G S    + ++ A +++A  D E   RE+  +++Q EKELE+KTE+YRKQ E E EKIRKELEKQH RDVEFRK+++E TIE QK++++LEA+ AKKELE E+      LE SK  T+I+V"
+                }
+              ]
+            },
+            {
+              "num": 34,
+              "description": [
+                {
+                  "id": "sp|J7M799.1|",
+                  "accession": "J7M799",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 1; Short=CAHS1; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS1; Short=TDP CAHS1 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|BAM37958.1|",
+                  "accession": "BAM37958",
+                  "title": "cytosolic abundant heat soluble protein 1 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|GAU88202.1|",
+                  "accession": "GAU88202",
+                  "title": "CAHS1 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 237,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 170.244,
+                  "score": 430,
+                  "evalue": 1.47987e-52,
+                  "identity": 87,
+                  "positive": 122,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 39,
+                  "hit_to": 208,
+                  "align_len": 170,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VVHKEFTHTDIRVPHIDAPPPIIAASAVGLAEEIVSHGFQASAARISGASTEVDMRPSPKLAEEARRDAERYQKEHEMINRQAEATLQKKAEEYRHQTEAEAEKIRRELEKQHERDIQFRKDLIDQTIEKQKREVDLEAKMAKRELDREAQLAKEALERSRMATNVEVTL",
+                  "midline": "V H  +THTD++V   +   P I++SA GLA+E+V  GFQAS +RI+GAS E+ +  +    EEARRD E   +E E+++RQ E  L++K E YR Q E E EKIR+ELEKQH RD++FRK+L++QTIE QKR++DLEA+ AK+EL+RE    K  LERS+  T+++V +"
+                }
+              ]
+            },
+            {
+              "num": 35,
+              "description": [
+                {
+                  "id": "gb|XJQ68658.1|",
+                  "accession": "XJQ68658",
+                  "title": "CAHS5b [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 297,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 169.859,
+                  "score": 429,
+                  "evalue": 1.22916e-51,
+                  "identity": 86,
+                  "positive": 121,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 99,
+                  "hit_to": 265,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEVRAPVIDTAPPIISTGASGMAEQIVGQGFTASAARITGSSADVNIVESAEAREKRMRDEERYAREQDAINRHADKDLEKKTDAYRKEAEHEAEKIRKALEKQHERDIEFRKEVVGSTIEKQKAEIELEAKRAKAALEHERQLANDALERSKMHTDVQVTM",
+                  "midline": "+SYTHT+V+  + +   P IS+ A G+A+++VG+GF AS +RITG+S ++ ++++    E+  RD E  AREQ+ ++R  +K+LE+KT+AYRK+ E E EKIRK LEKQH RD+EFRKE++  TIE QK +I+LEA+ AK  LE ER      LERSK HTD+QV M"
+                }
+              ]
+            },
+            {
+              "num": 36,
+              "description": [
+                {
+                  "id": "ref|XP_055330565.1|",
+                  "accession": "XP_055330565",
+                  "title": "cytosolic-abundant heat soluble protein 86272-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 297,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 169.859,
+                  "score": 429,
+                  "evalue": 1.33988e-51,
+                  "identity": 92,
+                  "positive": 127,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 88,
+                  "hit_to": 254,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEVRAPLIAPMAPIISTGSAGLAQEVIGEGFTASAARVTAGSQAGTVVETAEMREKALKDQEHYQREKEAIARSHEKELEKKTDSYRKEAEEEAEKIRKELEKQHARDVEFRKEMVDTTIERQKREVELEAKYAKKELEHERQLAQDALDKSRMATNIEVSM",
+                  "midline": "+SYTHT+V+  +   +AP IS+ SAGLAQE++GEGF AS +R+T  S   TV++T    E+A +D E   RE+E ++R  EKELE+KT++YRK+ E E EKIRKELEKQH RDVEFRKE+++ TIE QKR+++LEA+YAKKELE ER   +  L++S+  T+I+V+M"
+                }
+              ]
+            },
+            {
+              "num": 37,
+              "description": [
+                {
+                  "id": "dbj|GAU88387.1|",
+                  "accession": "GAU88387",
+                  "title": "CAHS6 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 243,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 167.933,
+                  "score": 424,
+                  "evalue": 1.35048e-51,
+                  "identity": 87,
+                  "positive": 118,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 38,
+                  "hit_to": 204,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SSYTHTEVSAPVITAPPPIISTGAAGLADQIVGQGFSASAARISGASVDVAVAETPEMRQKSAEDQARYQREQEAIARAHEKDLEKKTEHYRKEAEAEAERIRKALEQQHARDVEFRKEVVESAIDKQKREVDLEAKYAKKELEHERELAMNALEQSKLQTNVQVQM",
+                  "midline": "SSYTHT+V   +     P IS+ +AGLA ++VG+GF AS +RI+GAS ++ V +T    +++  D     REQE ++R  EK+LE+KTE YRK+ E E E+IRK LE+QH RDVEFRKE++E  I+ QKR++DLEA+YAKKELE ER      LE+SK  T++QV M"
+                }
+              ]
+            },
+            {
+              "num": 38,
+              "description": [
+                {
+                  "id": "gb|XJQ68660.1|",
+                  "accession": "XJQ68660",
+                  "title": "CAHS3c [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 243,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 167.933,
+                  "score": 424,
+                  "evalue": 1.38005e-51,
+                  "identity": 87,
+                  "positive": 116,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 38,
+                  "hit_to": 204,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEVSAPVITAPPPIISTGAAGLADQIVGQGFSASAARISGASVEVAVADTPEMRHKSAEDQARYQREQEAITRAHEKDMEKKTEHYRKEAEAEAERIRKALEHQHARDVEFRKEVVESAIDMQKREVDLEAKYAKKELEHERELAMNALEQSKMQTNVQVQM",
+                  "midline": "+SYTHT+V   +     P IS+ +AGLA ++VG+GF AS +RI+GAS E+ V DT     ++  D     REQE ++R  EK++E+KTE YRK+ E E E+IRK LE QH RDVEFRKE++E  I+ QKR++DLEA+YAKKELE ER      LE+SK  T++QV M"
+                }
+              ]
+            },
+            {
+              "num": 39,
+              "description": [
+                {
+                  "id": "ref|XP_055334646.1|",
+                  "accession": "XP_055334646",
+                  "title": "cytosolic-abundant heat soluble protein 94205-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 223,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 167.548,
+                  "score": 423,
+                  "evalue": 1.42608e-51,
+                  "identity": 89,
+                  "positive": 120,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 30,
+                  "hit_to": 197,
+                  "align_len": 168,
+                  "gaps": 1,
+                  "qseq": "HSSYTHTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "HSGYTHTEVRAPVVAPAPPIVATNVAGLAEEVVGKGFTASAARITSTSQEASLTPSPQLQEAARRDEERYQRERDAIAMQHEKDLERKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLVDTSIQRQKQEVELEARLAKKELEREAELAKEALEKSKLATNIEVKF",
+                  "midline": "HS YTHT+V+  +     P ++++ AGLA+E+VG+GF AS +RIT  S E ++  +    E ARRD E   RE++ ++ Q EK+LERKTEAYRK  E E EKIRKELEKQH RDVEFRK+L++ +I+ QK++++LEAR AKKELERE    K  LE+SK  T+I+V  "
+                }
+              ]
+            },
+            {
+              "num": 40,
+              "description": [
+                {
+                  "id": "gb|WBQ85739.1|",
+                  "accession": "WBQ85739",
+                  "title": "CAHS 8a [Macrobiotus pallarii]",
+                  "taxid": 576299,
+                  "sciname": "Macrobiotus pallarii"
+                }
+              ],
+              "len": 153,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 160.614,
+                  "score": 405,
+                  "evalue": 6.71164e-50,
+                  "identity": 80,
+                  "positive": 95,
+                  "query_from": 30,
+                  "query_to": 143,
+                  "hit_from": 40,
+                  "hit_to": 153,
+                  "align_len": 114,
+                  "gaps": 0,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLR",
+                  "hseq": "VKQSSYMHTEVKTPMMNLPTPFISTSLGLAQQLLGEGFQASVARISGASEESTVQDYPQLEEETRRDLEAKQREQDMLAQMFEKELQRKTEAYRKQQEIETERIRKELEKQHLR",
+                  "midline": "V+ SSY HT+VK  M NL  PFIS+S GLAQ+L+GEGFQASV+RI+GAS E TV D     EE RRD+EAK REQ++L++ FEKEL+RKTEAYRKQQE+ETE+IRKELEKQHLR"
+                }
+              ]
+            },
+            {
+              "num": 41,
+              "description": [
+                {
+                  "id": "gb|WBQ85732.1|",
+                  "accession": "WBQ85732",
+                  "title": "CAHS 8e [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 268,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 163.31,
+                  "score": 412,
+                  "evalue": 2.08757e-49,
+                  "identity": 90,
+                  "positive": 117,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 77,
+                  "hit_to": 259,
+                  "align_len": 183,
+                  "gaps": 14,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPFISS------------SAGLAQELVGEGF--QASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "LEEVSYKHITAKSIISEHITPVITVLQFFNLIAVNKVVVGISHLTCGVSLKLQASISRISAVTEDMQSIEIPELVEEARRAYAAKSHEIEVLGVQYEKELERKTEAYRKMQEAEADKIRKELEKQHMRDVEFRKEIAELAIDNQKKMIDLECRYAKKDMDRERTKVRLMLEQQKFHSDIQVRI",
+                  "midline": "+E  SY H   K  +   I P I+               G++    G     QAS+SRI+  + ++  I+     EEARR   AK+ E E+L  Q+EKELERKTEAYRK QE E +KIRKELEKQH+RDVEFRKE+ E  I+NQK+ IDLE RYAKK+++RER KV+ +LE+ KFH+DIQV +"
+                }
+              ]
+            },
+            {
+              "num": 42,
+              "description": [
+                {
+                  "id": "gb|OQV21546.1|",
+                  "accession": "OQV21546",
+                  "title": "hypothetical protein BV898_04448 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 210,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 160.999,
+                  "score": 406,
+                  "evalue": 2.72605e-49,
+                  "identity": 86,
+                  "positive": 120,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 20,
+                  "hit_to": 185,
+                  "align_len": 167,
+                  "gaps": 2,
+                  "qseq": "SSYTHTDVKVNMPNLIAP-FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEIKAPL-HVTSPILISSAEGLAQEIVGEGFTASAARVAGTATQEYVHETVETSRQAALDRQRRDREMEAVARRSEEEVAKKTEAYRKTAEAEAEKIRRELEKQHARDVEFRKDLVESAIDRQKREVDLEAKYAKTELEHERKLALEALERSKLESNIEVNF",
+                  "midline": "+SYTHT++K  + ++ +P  ISS+ GLAQE+VGEGF AS +R+ G + +  V +T   + +A  D + + RE E ++R+ E+E+ +KTEAYRK  E E EKIR+ELEKQH RDVEFRK+L+E  I+ QKR++DLEA+YAK ELE ER      LERSK  ++I+VN "
+                }
+              ]
+            },
+            {
+              "num": 43,
+              "description": [
+                {
+                  "id": "gb|WBQ85733.1|",
+                  "accession": "WBQ85733",
+                  "title": "CAHS 8a [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 127,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.918,
+                  "score": 398,
+                  "evalue": 3.52231e-49,
+                  "identity": 79,
+                  "positive": 96,
+                  "query_from": 90,
+                  "query_to": 198,
+                  "hit_from": 10,
+                  "hit_to": 118,
+                  "align_len": 109,
+                  "gaps": 0,
+                  "qseq": "TEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "AEEARRDFAAKTREQEMLSAQYEKEVEKKTEAYRKQQEAEADKIRKELEKQHLRDVEFRKEIVELAIENQKRMIDVESRYAKKDMDRERTKVRMMLEQQKFHSDIQVNI",
+                  "midline": " EEARRD  AK REQE+LS Q+EKE+E+KTEAYRKQQE E +KIRKELEKQHLRDVEFRKE++E  IENQKR ID+E+RYAKK+++RER KV+ +LE+ KFH+DIQVN+"
+                }
+              ]
+            },
+            {
+              "num": 44,
+              "description": [
+                {
+                  "id": "gb|WBQ85730.1|",
+                  "accession": "WBQ85730",
+                  "title": "CAHS 8b [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 125,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.147,
+                  "score": 396,
+                  "evalue": 7.99246e-49,
+                  "identity": 79,
+                  "positive": 97,
+                  "query_from": 91,
+                  "query_to": 196,
+                  "hit_from": 11,
+                  "hit_to": 116,
+                  "align_len": 106,
+                  "gaps": 0,
+                  "qseq": "EEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "EEARRDIEAKQREQDMLARQYQTELERKTEAYRKAQEVEVEKIRKELEKQHLRDVEFRKEVVEMAIENQKKQIDLESRYAKKEMDRERMRARQMLEQQKFHSDIQV",
+                  "midline": "EEARRD+EAK REQ++L+RQ++ ELERKTEAYRK QEVE EKIRKELEKQHLRDVEFRKE++E  IENQK+QIDLE+RYAKKE++RER + +++LE+ KFH+DIQV"
+                }
+              ]
+            },
+            {
+              "num": 45,
+              "description": [
+                {
+                  "id": "gb|OQV21654.1|",
+                  "accession": "OQV21654",
+                  "title": "hypothetical protein BV898_04552 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 239,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 159.844,
+                  "score": 403,
+                  "evalue": 1.84951e-48,
+                  "identity": 87,
+                  "positive": 123,
+                  "query_from": 16,
+                  "query_to": 183,
+                  "hit_from": 19,
+                  "hit_to": 180,
+                  "align_len": 169,
+                  "gaps": 8,
+                  "qseq": "SNNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKR",
+                  "hseq": "NNSGHADVKKHQQQVEHTEFTHTEVKAPLIHPAPPIISTGAAGLAEEIVGQGFTASAARISGAFGR-------NGRKEARRDQERYRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIESTIDRQKREVDLEAKMAKRELDREGQWPRR",
+                  "midline": "+N+G    ++ +++VEH+ +THT+VK  + +   P IS+ +AGLA+E+VG+GF AS +RI+GA G           +EARRD E   +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E TI+ QKR++DLEA+ AK+EL+RE    +R"
+                }
+              ]
+            },
+            {
+              "num": 46,
+              "description": [
+                {
+                  "id": "gb|WBQ85683.1|",
+                  "accession": "WBQ85683",
+                  "title": "CAHS 1a, partial [Dactylobiotus sp.]",
+                  "taxid": 2864188,
+                  "sciname": "Dactylobiotus sp."
+                }
+              ],
+              "len": 196,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 158.303,
+                  "score": 399,
+                  "evalue": 2.297e-48,
+                  "identity": 85,
+                  "positive": 106,
+                  "query_from": 51,
+                  "query_to": 198,
+                  "hit_from": 4,
+                  "hit_to": 151,
+                  "align_len": 148,
+                  "gaps": 0,
+                  "qseq": "FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "FYSIAAGLAQDIVGQGFTASAARIAGASSEAVVQASPELLEQARVDEERYHREQNLIASHHERDLEKKTEAYRKQAEAEAEKIRKELEKQHNRDIEFRKDLVEGAIERQKREVDLEAKTAKQGLEREGKMAKEALERSKLATSVEVNF",
+                  "midline": "F S +AGLAQ++VG+GF AS +RI GAS E  V  +    E+AR D E   REQ L++   E++LE+KTEAYRKQ E E EKIRKELEKQH RD+EFRK+L+E  IE QKR++DLEA+ AK+ LERE    K  LERSK  T ++VN "
+                }
+              ]
+            },
+            {
+              "num": 47,
+              "description": [
+                {
+                  "id": "gb|WBQ85684.1|",
+                  "accession": "WBQ85684",
+                  "title": "CAHS 1b, partial [Dactylobiotus sp.]",
+                  "taxid": 2864188,
+                  "sciname": "Dactylobiotus sp."
+                }
+              ],
+              "len": 175,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.532,
+                  "score": 397,
+                  "evalue": 2.38538e-48,
+                  "identity": 85,
+                  "positive": 106,
+                  "query_from": 51,
+                  "query_to": 198,
+                  "hit_from": 4,
+                  "hit_to": 151,
+                  "align_len": 148,
+                  "gaps": 0,
+                  "qseq": "FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "FYSIAAGLAQDIVGQGFTASAARIAGASSEAVVQASPELLEQARVDEERYHREQNLIASHHERDLEKKTEAYRKQAEAEAEKIRKELEKQHNRDIEFRKDLVESAIERQKREVDLEAKTAKQGLEREGKMAKEALERSKLATSVEVNF",
+                  "midline": "F S +AGLAQ++VG+GF AS +RI GAS E  V  +    E+AR D E   REQ L++   E++LE+KTEAYRKQ E E EKIRKELEKQH RD+EFRK+L+E  IE QKR++DLEA+ AK+ LERE    K  LERSK  T ++VN "
+                }
+              ]
+            },
+            {
+              "num": 48,
+              "description": [
+                {
+                  "id": "gb|OQV20263.1|",
+                  "accession": "OQV20263",
+                  "title": "hypothetical protein BV898_05814 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 287,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 160.614,
+                  "score": 405,
+                  "evalue": 4.43637e-48,
+                  "identity": 87,
+                  "positive": 115,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 98,
+                  "hit_to": 264,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFI-SSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "TSYTHTEAHAPLITPSQPFIVTGAAGLAQEIVGEGFTASASRISGGAVNTKVIETAEMRQKELREQEQFAREQAAIIQHHDKDLARKTEKYQKEAEAEAEKIRKELEKQHARDVEFRKDLVETAIDRQKQEIDLEAKKAKADLERERQMAKEALDNSKMQTNIEVQM",
+                  "midline": "+SYTHT+    +     PFI + +AGLAQE+VGEGF AS SRI+G +    VI+T    ++  R+ E  AREQ  + +  +K+L RKTE Y+K+ E E EKIRKELEKQH RDVEFRK+L+E  I+ QK++IDLEA+ AK +LERER   K  L+ SK  T+I+V M"
+                }
+              ]
+            },
+            {
+              "num": 49,
+              "description": [
+                {
+                  "id": "gb|WBQ85690.1|",
+                  "accession": "WBQ85690",
+                  "title": "CAHS 5a, partial [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 260,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.918,
+                  "score": 398,
+                  "evalue": 1.93382e-47,
+                  "identity": 83,
+                  "positive": 114,
+                  "query_from": 35,
+                  "query_to": 198,
+                  "hit_from": 58,
+                  "hit_to": 222,
+                  "align_len": 165,
+                  "gaps": 1,
+                  "qseq": "YTHTDVKVNMPNLIAPFI-SSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YTHTDVRKPSMGTIQPIVMSSAAGLAQEIVAEGFHASAASVHSTTAATTVAESPQTYELKLRDLEHYRREQEAISRKYDKEVEKLTEKYRRKTEAEADKIRKELEKQHARDVEFREKLVQEAIARQKEEIVLEAKYATKELDRQRILALEALERSRHHANIQVNL",
+                  "midline": "YTHTDV+      I P + SS+AGLAQE+V EGF AS + +   +   TV ++    E   RD+E   REQE +SR+++KE+E+ TE YR++ E E +KIRKELEKQH RDVEFR++L+++ I  QK +I LEA+YA KEL+R+R      LERS+ H +IQVN+"
+                }
+              ]
+            },
+            {
+              "num": 50,
+              "description": [
+                {
+                  "id": "gb|WBQ85691.1|",
+                  "accession": "WBQ85691",
+                  "title": "CAHS 5c [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 266,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.918,
+                  "score": 398,
+                  "evalue": 2.50957e-47,
+                  "identity": 83,
+                  "positive": 114,
+                  "query_from": 35,
+                  "query_to": 198,
+                  "hit_from": 58,
+                  "hit_to": 222,
+                  "align_len": 165,
+                  "gaps": 1,
+                  "qseq": "YTHTDVKVNMPNLIAPFI-SSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YTHTDVRKPSMGTIQPIVMSSAAGLAQEIVAEGFHASAASVHSTTAATTVAESPQTYELKLRDLEHYRREQEAISRKYDKEVEKLTEKYRRKTEAEADKIRKELEKQHARDVEFREKLVQEAIARQKEEIVLEAKYATKELDRQRILALEALERSRHHANIQVNL",
+                  "midline": "YTHTDV+      I P + SS+AGLAQE+V EGF AS + +   +   TV ++    E   RD+E   REQE +SR+++KE+E+ TE YR++ E E +KIRKELEKQH RDVEFR++L+++ I  QK +I LEA+YA KEL+R+R      LERS+ H +IQVN+"
+                }
+              ]
+            },
+            {
+              "num": 51,
+              "description": [
+                {
+                  "id": "ref|XP_055347820.1|",
+                  "accession": "XP_055347820",
+                  "title": "cytosolic-abundant heat soluble protein 94205-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 223,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 156.377,
+                  "score": 394,
+                  "evalue": 2.52526e-47,
+                  "identity": 85,
+                  "positive": 116,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 32,
+                  "hit_to": 201,
+                  "align_len": 170,
+                  "gaps": 1,
+                  "qseq": "VEHSSYTHTDVKVNMPNLIAPF-ISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VHTTSYTHAEAKAPVLNVPDPLTVTGIAGLGQTLVGEGFAASAVRASGESERVTVLPNEHLTEEARRDQEKYQKEKEAIAERQKHALEAKTEAYRKEAEQQAEKIRKEMEKQHERDVGFRQELVSETIAAQKKQVDLEAQMAKKQLEREGQAAREALEKSKMTSNVEVNF",
+                  "midline": "V  +SYTH + K  + N+  P  ++  AGL Q LVGEGF AS  R +G S  +TV+  E  TEEARRD E   +E+E ++ + +  LE KTEAYRK+ E + EKIRKE+EKQH RDV FR+EL+ +TI  QK+Q+DLEA+ AKK+LERE    +  LE+SK  ++++VN "
+                }
+              ]
+            },
+            {
+              "num": 52,
+              "description": [
+                {
+                  "id": "ref|XP_055351814.1|",
+                  "accession": "XP_055351814",
+                  "title": "cytosolic-abundant heat soluble protein 94205-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 232,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 156.377,
+                  "score": 394,
+                  "evalue": 3.26805e-47,
+                  "identity": 84,
+                  "positive": 112,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 39,
+                  "hit_to": 203,
+                  "align_len": 167,
+                  "gaps": 2,
+                  "qseq": "HSSYTHTDVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "HTGYTHTQVTAPLVAPAPPIIQTPR-MAEELVG-GFTGSAARYTATTGELNIQPSERLLQEAARDSAAHSRESEAIAKAHERELEKKTEQYRKEAEAEAEKIRKELEKQHERDIEFRKGLIDSAIERQKREVELEAKMAKRELEREAQLAKEALERSKLATNVEVNF",
+                  "midline": "H+ YTHT V   +     P I +   +A+ELVG GF  S +R T  +GEL +  +E   +EA RD  A +RE E +++  E+ELE+KTE YRK+ E E EKIRKELEKQH RD+EFRK L++  IE QKR+++LEA+ AK+ELERE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 53,
+              "description": [
+                {
+                  "id": "ref|XP_055357665.1|",
+                  "accession": "XP_055357665",
+                  "title": "cytosolic-abundant heat soluble protein 86272-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 271,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.532,
+                  "score": 397,
+                  "evalue": 3.60187e-47,
+                  "identity": 83,
+                  "positive": 117,
+                  "query_from": 35,
+                  "query_to": 198,
+                  "hit_from": 62,
+                  "hit_to": 227,
+                  "align_len": 166,
+                  "gaps": 2,
+                  "qseq": "YTHTDV-KVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEAR-RDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YTHTDARKPSLGNVQPVVISTATGLAQEIVADGFQASAASVHVSAGSAATITESPQTYELKLRDLEHYRREQESIARKYEKEVEKLTEKYRRKTEAEAEKIRKELEKQHARDVEFREKLVQEAVARQKEEILLEAKYAAKELERQRTLAMEALERSRHHANIQVNL",
+                  "midline": "YTHTD  K ++ N+    IS++ GLAQE+V +GFQAS + +  ++G    I    +T E + RD+E   REQE ++R++EKE+E+ TE YR++ E E EKIRKELEKQH RDVEFR++L+++ +  QK +I LEA+YA KELER+R      LERS+ H +IQVN+"
+                }
+              ]
+            },
+            {
+              "num": 54,
+              "description": [
+                {
+                  "id": "gb|WBQ85712.1|",
+                  "accession": "WBQ85712",
+                  "title": "CAHS 4a [Macrobiotus joannae]",
+                  "taxid": 947161,
+                  "sciname": "Macrobiotus joannae"
+                }
+              ],
+              "len": 285,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.918,
+                  "score": 398,
+                  "evalue": 4.03478e-47,
+                  "identity": 83,
+                  "positive": 115,
+                  "query_from": 35,
+                  "query_to": 196,
+                  "hit_from": 96,
+                  "hit_to": 258,
+                  "align_len": 163,
+                  "gaps": 1,
+                  "qseq": "YTHTDVKVNMPNLIAPF-ISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "HTHTEVRAPIINAPAPIMVTSVGGLADELVSEGFTASATRISSEASHQTIVESAALHRQAAQDKERYDREQAAISKQHEKDLEKKTEKYRKDAEEQAEKIRKEMEKQHAKDIEFRKELVETAIDRQKKEVELEAKYAKKELEHERQKALDALEHSKMSTNIEV",
+                  "midline": "+THT+V+  + N  AP  ++S  GLA ELV EGF AS +RI+  +   T++++ A   +A +D E   REQ  +S+Q EK+LE+KTE YRK  E + EKIRKE+EKQH +D+EFRKEL+E  I+ QK++++LEA+YAKKELE ER K    LE SK  T+I+V"
+                }
+              ]
+            },
+            {
+              "num": 55,
+              "description": [
+                {
+                  "id": "gb|WBQ85693.1|",
+                  "accession": "WBQ85693",
+                  "title": "CAHS 5b [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 272,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 155.992,
+                  "score": 393,
+                  "evalue": 1.48497e-46,
+                  "identity": 82,
+                  "positive": 113,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 58,
+                  "hit_to": 225,
+                  "align_len": 168,
+                  "gaps": 1,
+                  "qseq": "HSSYTHTDVKVNMPNLIAPF-ISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "HTVYTHTDVRVPALATVQPVVISSAVGFAREIVSDGFQGSAASVHSTSGVTTVAESPHTYEVKLKDLEHYRREQESIAHKYEKEVEKLTEKYRRKTEAEAEKIRKELEKQHARDVNFREKLVQEAIARQKEEIALEAKYATKELERQRTLALDALERSRHQADIQVNL",
+                  "midline": "H+ YTHTDV+V     + P  ISS+ G A+E+V +GFQ S + +   SG  TV ++    E   +D+E   REQE ++ ++EKE+E+ TE YR++ E E EKIRKELEKQH RDV FR++L+++ I  QK +I LEA+YA KELER+R      LERS+   DIQVN+"
+                }
+              ]
+            },
+            {
+              "num": 56,
+              "description": [
+                {
+                  "id": "gb|XJQ68654.1|",
+                  "accession": "XJQ68654",
+                  "title": "CAHS3b [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 199,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 150.984,
+                  "score": 380,
+                  "evalue": 1.69353e-45,
+                  "identity": 84,
+                  "positive": 115,
+                  "query_from": 35,
+                  "query_to": 198,
+                  "hit_from": 15,
+                  "hit_to": 178,
+                  "align_len": 165,
+                  "gaps": 2,
+                  "qseq": "YTHTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YTHTEMKAPVIQSMSPVIASGVSGLAEELVSHGGTTSTARVS-ASAVPIVHDTPELRQKSAEDNARYQREQETIARQHEKDLEKKTEAYRKEAEAEAEKIRKQLEAQHARDVEFRKEIVETAIDRQKREIELEAKYAKKELEHERQLALKALEQSKLATNVRVQM",
+                  "midline": "YTHT++K  +   ++P I+S  +GLA+ELV  G   S +R++ AS    V DT    +++  D     REQE ++RQ EK+LE+KTEAYRK+ E E EKIRK+LE QH RDVEFRKE++E  I+ QKR+I+LEA+YAKKELE ER    + LE+SK  T+++V M"
+                }
+              ]
+            },
+            {
+              "num": 57,
+              "description": [
+                {
+                  "id": "dbj|GAV04192.1|",
+                  "accession": "GAV04192",
+                  "title": "CAHS13 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 198,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 150.984,
+                  "score": 380,
+                  "evalue": 1.73601e-45,
+                  "identity": 84,
+                  "positive": 115,
+                  "query_from": 35,
+                  "query_to": 198,
+                  "hit_from": 14,
+                  "hit_to": 177,
+                  "align_len": 165,
+                  "gaps": 2,
+                  "qseq": "YTHTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YTHTEMKAPVIQSMSPVIASGVSGLAEELVSHGGTTSTARVS-ASAVPIVHDTPELRQKSAEDNARYQREQETIARQHEKDLEKKTEAYRKEAEAEAEKIRKQLEAQHARDVEFRKEIVETAIDRQKREIELEAKYAKKELEHERQLALKALEQSKLATNVRVQM",
+                  "midline": "YTHT++K  +   ++P I+S  +GLA+ELV  G   S +R++ AS    V DT    +++  D     REQE ++RQ EK+LE+KTEAYRK+ E E EKIRK+LE QH RDVEFRKE++E  I+ QKR+I+LEA+YAKKELE ER    + LE+SK  T+++V M"
+                }
+              ]
+            },
+            {
+              "num": 58,
+              "description": [
+                {
+                  "id": "gb|WBQ85697.1|",
+                  "accession": "WBQ85697",
+                  "title": "CAHS 5a, partial [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 208,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 150.984,
+                  "score": 380,
+                  "evalue": 2.64711e-45,
+                  "identity": 82,
+                  "positive": 118,
+                  "query_from": 32,
+                  "query_to": 197,
+                  "hit_from": 25,
+                  "hit_to": 191,
+                  "align_len": 170,
+                  "gaps": 7,
+                  "qseq": "HSSYTHTDVKVNMPNLIAP----FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "HTTYTHTDARV--PQL-APQQAVVITSAAGLAQEIVAEGFQASAASVSSTTGAVNVTDSAQTYATKLKDLDHYREERDKIARKYEKEIEKMTEKYRRKTEAEAEKIRRELEKQHERDVAFREKLVEEAIARQKEEITLEAKYAQKELERQRVLAMDALERSRNEADIQVS",
+                  "midline": "H++YTHTD +V  P L AP     I+S+AGLAQE+V EGFQAS + ++  +G + V D+        +D++    E++ ++R++EKE+E+ TE YR++ E E EKIR+ELEKQH RDV FR++L+E+ I  QK +I LEA+YA+KELER+R      LERS+   DIQV+"
+                }
+              ]
+            },
+            {
+              "num": 59,
+              "description": [
+                {
+                  "id": "gb|WBQ85698.1|",
+                  "accession": "WBQ85698",
+                  "title": "CAHS 5b [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 236,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 150.599,
+                  "score": 379,
+                  "evalue": 6.39714e-45,
+                  "identity": 82,
+                  "positive": 118,
+                  "query_from": 32,
+                  "query_to": 197,
+                  "hit_from": 53,
+                  "hit_to": 219,
+                  "align_len": 170,
+                  "gaps": 7,
+                  "qseq": "HSSYTHTDVKVNMPNLIAP----FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "HTTYTHTDARV--PQL-APQQAVVITSAAGLAQEIVAEGFQASAASVSSTTGAVNVTDSAQTYATKLKDLDHYREERDKIARKYEKEIEKMTEKYRRKTEAEAEKIRRELEKQHERDVAFREKLVEEAIARQKEEITLEAKYAQKELERQRVLAMDALERSRNEADIQVS",
+                  "midline": "H++YTHTD +V  P L AP     I+S+AGLAQE+V EGFQAS + ++  +G + V D+        +D++    E++ ++R++EKE+E+ TE YR++ E E EKIR+ELEKQH RDV FR++L+E+ I  QK +I LEA+YA+KELER+R      LERS+   DIQV+"
+                }
+              ]
+            },
+            {
+              "num": 60,
+              "description": [
+                {
+                  "id": "gb|WBQ85714.1|",
+                  "accession": "WBQ85714",
+                  "title": "CAHS 4a [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 271,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 150.984,
+                  "score": 380,
+                  "evalue": 1.54491e-44,
+                  "identity": 83,
+                  "positive": 118,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 77,
+                  "hit_to": 246,
+                  "align_len": 170,
+                  "gaps": 2,
+                  "qseq": "EHSSY-THTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EHSTHRTHTEVRAPLITPAAPIVSTSVSGLAQDIVSEGFTASAARVSAESSHELVVETDEMRRKAAADRERYEREQAAIEKQYEHNLEKKTEKYRKEAEEQAEKIRKEMEKQHHKDVEFRKELVEAAIDKQKKEIEVEAKLARKELELERQKAIEALERSKMSTNIEVKF",
+                  "midline": "EHS++ THT+V+  +    AP +S+S +GLAQ++V EGF AS +R++  S    V++T+    +A  D E   REQ  + +Q+E  LE+KTE YRK+ E + EKIRKE+EKQH +DVEFRKEL+E  I+ QK++I++EA+ A+KELE ER K    LERSK  T+I+V  "
+                }
+              ]
+            },
+            {
+              "num": 61,
+              "description": [
+                {
+                  "id": "gb|WBQ85713.1|",
+                  "accession": "WBQ85713",
+                  "title": "CAHS 4a, partial [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 295,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 151.369,
+                  "score": 381,
+                  "evalue": 1.8221e-44,
+                  "identity": 84,
+                  "positive": 118,
+                  "query_from": 31,
+                  "query_to": 198,
+                  "hit_from": 106,
+                  "hit_to": 275,
+                  "align_len": 170,
+                  "gaps": 2,
+                  "qseq": "EHSSY-THTDVKVNMPNLIAPFISSS-AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EHSTHRTHTEVRAPLITPAAPIVSTSVSGLAQDIVSEGFTASAARVSAESSHELVIETDEMRRKAAADRERYEREQAAIEKQYEHNLEKKTEKYRKEAEEQAEKIRKEMEKQHHKDVEFRKELVEAAIDKQKKEIEVEAKLARKELELERQKAIEALERSKMSTNIEVKF",
+                  "midline": "EHS++ THT+V+  +    AP +S+S +GLAQ++V EGF AS +R++  S    VI+T+    +A  D E   REQ  + +Q+E  LE+KTE YRK+ E + EKIRKE+EKQH +DVEFRKEL+E  I+ QK++I++EA+ A+KELE ER K    LERSK  T+I+V  "
+                }
+              ]
+            },
+            {
+              "num": 62,
+              "description": [
+                {
+                  "id": "gb|WBQ85700.1|",
+                  "accession": "WBQ85700",
+                  "title": "CAHS 5a [Dactylobiotus sp.]",
+                  "taxid": 2864188,
+                  "sciname": "Dactylobiotus sp."
+                }
+              ],
+              "len": 245,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 149.443,
+                  "score": 376,
+                  "evalue": 2.9597e-44,
+                  "identity": 81,
+                  "positive": 118,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 39,
+                  "hit_to": 208,
+                  "align_len": 170,
+                  "gaps": 3,
+                  "qseq": "HSSYT-HTDVK--VNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "HSVHTVHTDVRSPTQMPHQHASVISSPAGLAQEMVAEGFQASAATLSSHSASICIAESPLIQEKRMKDEEEYRRQQDAIAHKYEKEIEKLTENYRRKTEAEAEKIRKELEKQHERDVVFREKLVEEAIERQKEEMALEAKFARKELEREKLLALEALERSRYQADIHVDL",
+                  "midline": "HS +T HTDV+    MP+  A  ISS AGLAQE+V EGFQAS + ++  S  + + ++    E+  +D E   R+Q+ ++ ++EKE+E+ TE YR++ E E EKIRKELEKQH RDV FR++L+E+ IE QK ++ LEA++A+KELERE+      LERS++  DI V++"
+                }
+              ]
+            },
+            {
+              "num": 63,
+              "description": [
+                {
+                  "id": "gb|WBQ85734.1|",
+                  "accession": "WBQ85734",
+                  "title": "CAHS 8c [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 127,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 144.05,
+                  "score": 362,
+                  "evalue": 1.08622e-43,
+                  "identity": 74,
+                  "positive": 90,
+                  "query_from": 90,
+                  "query_to": 198,
+                  "hit_from": 10,
+                  "hit_to": 118,
+                  "align_len": 109,
+                  "gaps": 0,
+                  "qseq": "TEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "VEEARRAHAAKSHEIEVLGVQYEKELERKTEAYRKMQEVEADKIRKELEKQHMRDVEFRKEIAELAIDNQKKMIDLECRYAKKDMDRERTKVRLMLEQQKFHSDIQVRI",
+                  "midline": " EEARR   AK+ E E+L  Q+EKELERKTEAYRK QEVE +KIRKELEKQH+RDVEFRKE+ E  I+NQK+ IDLE RYAKK+++RER KV+ +LE+ KFH+DIQV +"
+                }
+              ]
+            },
+            {
+              "num": 64,
+              "description": [
+                {
+                  "id": "gb|WBQ85720.1|",
+                  "accession": "WBQ85720",
+                  "title": "CAHS 7a [Mesobiotus philippinicus]",
+                  "taxid": 1867265,
+                  "sciname": "Mesobiotus philippinicus"
+                }
+              ],
+              "len": 179,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 144.821,
+                  "score": 364,
+                  "evalue": 2.65025e-43,
+                  "identity": 77,
+                  "positive": 103,
+                  "query_from": 62,
+                  "query_to": 198,
+                  "hit_from": 20,
+                  "hit_to": 155,
+                  "align_len": 137,
+                  "gaps": 1,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "LIGEGMSVNVQRVTAASQEI-VYESPELAAEAQRDYEEKEKEHAQLAVAFEKELERRTEIYRKQQEEEAEKIRRELEKQHLRDVEFRQSLVEVTIENQKKQIDIETRYAKRDMDRQKRAAKESLERNKFKQEVQVSI",
+                  "midline": "L+GEG   +V R+T AS E+ V ++     EA+RD E K +E   L+  FEKELER+TE YRKQQE E EKIR+ELEKQHLRDVEFR+ L+E TIENQK+QID+E RYAK++++R++   K  LER+KF  ++QV++"
+                }
+              ]
+            },
+            {
+              "num": 65,
+              "description": [
+                {
+                  "id": "gb|WBQ85669.1|",
+                  "accession": "WBQ85669",
+                  "title": "CAHS 1a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                },
+                {
+                  "id": "gb|WBQ85671.1|",
+                  "accession": "WBQ85671",
+                  "title": "CAHS 1a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                }
+              ],
+              "len": 139,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 143.28,
+                  "score": 360,
+                  "evalue": 2.67179e-43,
+                  "identity": 73,
+                  "positive": 101,
+                  "query_from": 51,
+                  "query_to": 177,
+                  "hit_from": 2,
+                  "hit_to": 128,
+                  "align_len": 127,
+                  "gaps": 0,
+                  "qseq": "FISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERE",
+                  "hseq": "FCVAAAGLAEEIVGQGFSASVARISGSSNEVHVQETPEQSAQARRDHERYLQEQGSIAHQQERDIEKKTEAYRKTAEAEAEKIRKELEKQHARDIEFRKDLVESAIERQKREVDLEAKMAKRELDRE",
+                  "midline": "F  ++AGLA+E+VG+GF ASV+RI+G+S E+ V +T  ++ +ARRD E   +EQ  ++ Q E+++E+KTEAYRK  E E EKIRKELEKQH RD+EFRK+L+E  IE QKR++DLEA+ AK+EL+RE"
+                }
+              ]
+            },
+            {
+              "num": 66,
+              "description": [
+                {
+                  "id": "gb|WBQ85721.1|",
+                  "accession": "WBQ85721",
+                  "title": "CAHS 7b [Mesobiotus philippinicus]",
+                  "taxid": 1867265,
+                  "sciname": "Mesobiotus philippinicus"
+                }
+              ],
+              "len": 179,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 144.436,
+                  "score": 363,
+                  "evalue": 3.36342e-43,
+                  "identity": 77,
+                  "positive": 103,
+                  "query_from": 62,
+                  "query_to": 198,
+                  "hit_from": 20,
+                  "hit_to": 155,
+                  "align_len": 137,
+                  "gaps": 1,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "LIGEGMSVNVQRVTAASQEI-VYESPELAAEAQRDYEDKEKEHAQLAVAFEKELERRTEIYRKQQEEEAEKIRRELEKQHLRDVEFRQSLVEVTIENQKKQIDIETRYAKRDMDRQKRAAKESLERNKFKQEVQVSI",
+                  "midline": "L+GEG   +V R+T AS E+ V ++     EA+RD E K +E   L+  FEKELER+TE YRKQQE E EKIR+ELEKQHLRDVEFR+ L+E TIENQK+QID+E RYAK++++R++   K  LER+KF  ++QV++"
+                }
+              ]
+            },
+            {
+              "num": 67,
+              "description": [
+                {
+                  "id": "gb|WBQ85696.1|",
+                  "accession": "WBQ85696",
+                  "title": "CAHS 5a [Macrobiotus joannae]",
+                  "taxid": 947161,
+                  "sciname": "Macrobiotus joannae"
+                }
+              ],
+              "len": 262,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 146.747,
+                  "score": 369,
+                  "evalue": 4.06403e-43,
+                  "identity": 87,
+                  "positive": 117,
+                  "query_from": 32,
+                  "query_to": 196,
+                  "hit_from": 52,
+                  "hit_to": 219,
+                  "align_len": 171,
+                  "gaps": 9,
+                  "qseq": "HSSYTHTDVKVNMPNLIAP----FISSSAGLAQELVGEGFQASVSRITGAS--GELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "HTSYTHTEAR--MPQL-APHQPVIISSSAGLAQGIVAEGFQASAASITTSTTGGVYTVSDSPQTHALKLKDLAHYREEQEKIAKKYEKEVEKLTEKYRKRTEQEADKIRKELEKQHERDVQFREKLVEEAIARQKEELSLEAKYAQKELERQRMMAMDALERSRKEADIQV",
+                  "midline": "H+SYTHT+ +  MP L AP     ISSSAGLAQ +V EGFQAS + IT ++  G  TV D+        +D+     EQE +++++EKE+E+ TE YRK+ E E +KIRKELEKQH RDV+FR++L+E+ I  QK ++ LEA+YA+KELER+R      LERS+   DIQV"
+                }
+              ]
+            },
+            {
+              "num": 68,
+              "description": [
+                {
+                  "id": "gb|WBQ85689.1|",
+                  "accession": "WBQ85689",
+                  "title": "CAHS 2a, partial [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 168,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 144.05,
+                  "score": 362,
+                  "evalue": 4.44689e-43,
+                  "identity": 75,
+                  "positive": 102,
+                  "query_from": 56,
+                  "query_to": 196,
+                  "hit_from": 9,
+                  "hit_to": 149,
+                  "align_len": 141,
+                  "gaps": 0,
+                  "qseq": "AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "AGLGQALVGEGFTASAARISGGAGEIIVQNNAQQSEEARRDQERYQREQDAISRRQEQLVEAKSEAYRKDAEAQAEKIRKELEKQHQKDVDFRKELVTDAISAQKKQVELEAMMAKRELDREAQAAREALDKSKMATNVSV",
+                  "midline": "AGL Q LVGEGF AS +RI+G +GE+ V +   ++EEARRD E   REQ+ +SR+ E+ +E K+EAYRK  E + EKIRKELEKQH +DV+FRKEL+   I  QK+Q++LEA  AK+EL+RE    +  L++SK  T++ V"
+                }
+              ]
+            },
+            {
+              "num": 69,
+              "description": [
+                {
+                  "id": "gb|WBQ85670.1|",
+                  "accession": "WBQ85670",
+                  "title": "CAHS 1b [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                }
+              ],
+              "len": 155,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 143.28,
+                  "score": 360,
+                  "evalue": 4.54025e-43,
+                  "identity": 75,
+                  "positive": 105,
+                  "query_from": 44,
+                  "query_to": 177,
+                  "hit_from": 16,
+                  "hit_to": 151,
+                  "align_len": 136,
+                  "gaps": 2,
+                  "qseq": "MPNLIAPFISS--SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERE",
+                  "hseq": "IENVILTFMFCVVAAGLAEEIVGQGFSASVSRISGSSNEVHVQETPEQSAQARRDHERYLQEQGSIAHQQERDIEKKTEAYRKTAEAEAEKIRKELEKQHARDIDFRKDLVESAIERQKREVDLEAKMAKRELDRE",
+                  "midline": "+ N+I  F+    +AGLA+E+VG+GF ASVSRI+G+S E+ V +T  ++ +ARRD E   +EQ  ++ Q E+++E+KTEAYRK  E E EKIRKELEKQH RD++FRK+L+E  IE QKR++DLEA+ AK+EL+RE"
+                }
+              ]
+            },
+            {
+              "num": 70,
+              "description": [
+                {
+                  "id": "gb|WBQ85685.1|",
+                  "accession": "WBQ85685",
+                  "title": "CAHS 1c, partial [Dactylobiotus sp.]",
+                  "taxid": 2864188,
+                  "sciname": "Dactylobiotus sp."
+                }
+              ],
+              "len": 169,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 143.28,
+                  "score": 360,
+                  "evalue": 8.59064e-43,
+                  "identity": 76,
+                  "positive": 103,
+                  "query_from": 55,
+                  "query_to": 198,
+                  "hit_from": 5,
+                  "hit_to": 148,
+                  "align_len": 144,
+                  "gaps": 0,
+                  "qseq": "SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SAGLAEEIVGQGFTASATRIGGTAAETHCEASPQLLEQARIDQESYHRELALIASQQEKDVEKKTEAYRKQAEAEAEMIRKELEKQHVRDVDFRKDLVASAIDRQKREVDVEAKMAKRELEREGMMAKEALDRSKLTTSVEVSF",
+                  "midline": "SAGLA+E+VG+GF AS +RI G + E     +    E+AR D E+  RE  L++ Q EK++E+KTEAYRKQ E E E IRKELEKQH+RDV+FRK+L+   I+ QKR++D+EA+ AK+ELERE    K  L+RSK  T ++V+ "
+                }
+              ]
+            },
+            {
+              "num": 71,
+              "description": [
+                {
+                  "id": "gb|WBQ85687.1|",
+                  "accession": "WBQ85687",
+                  "title": "CAHS 2b, partial [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 144.05,
+                  "score": 362,
+                  "evalue": 1.13031e-42,
+                  "identity": 74,
+                  "positive": 102,
+                  "query_from": 52,
+                  "query_to": 194,
+                  "hit_from": 1,
+                  "hit_to": 143,
+                  "align_len": 143,
+                  "gaps": 0,
+                  "qseq": "ISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDI",
+                  "hseq": "CSDLAGLGQALVGEGFTASAARISGGAGEIIVQNNAQQSEEARRDQERYQREQDAIARRQEQLVESKSEAYRKDAEAQAEKIRKELEKQHQKDVDFRKELVTDAISAQKKQVELEAMMAKRELDREAQAAREALDKSKMATNV",
+                  "midline": " S  AGL Q LVGEGF AS +RI+G +GE+ V +   ++EEARRD E   REQ+ ++R+ E+ +E K+EAYRK  E + EKIRKELEKQH +DV+FRKEL+   I  QK+Q++LEA  AK+EL+RE    +  L++SK  T++"
+                }
+              ]
+            },
+            {
+              "num": 72,
+              "description": [
+                {
+                  "id": "gb|WBQ85681.1|",
+                  "accession": "WBQ85681",
+                  "title": "CAHS 1a, partial [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 189,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 142.124,
+                  "score": 357,
+                  "evalue": 4.01675e-42,
+                  "identity": 78,
+                  "positive": 102,
+                  "query_from": 55,
+                  "query_to": 198,
+                  "hit_from": 3,
+                  "hit_to": 145,
+                  "align_len": 144,
+                  "gaps": 1,
+                  "qseq": "SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SANIAEQLVG-GFTGSAARYTATTGDITIQPNAKLAQEAARDEEARRREGDAIASQHEKLLERKTEEYRKQAEQEAEKIRKELEKQHERDIEFRKGLIDSAIDRQKKEVDLEAKMAKKELEREAQLAKEALERSKLATNVEVNF",
+                  "midline": "SA +A++LVG GF  S +R T  +G++T+       +EA RD EA+ RE + ++ Q EK LERKTE YRKQ E E EKIRKELEKQH RD+EFRK L++  I+ QK+++DLEA+ AKKELERE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 73,
+              "description": [
+                {
+                  "id": "gb|WBQ85717.1|",
+                  "accession": "WBQ85717",
+                  "title": "CAHS 7a, partial [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 158,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 140.198,
+                  "score": 352,
+                  "evalue": 7.72158e-42,
+                  "identity": 71,
+                  "positive": 99,
+                  "query_from": 62,
+                  "query_to": 198,
+                  "hit_from": 4,
+                  "hit_to": 140,
+                  "align_len": 137,
+                  "gaps": 0,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "FVGEGLHVNVSRIMGASKQTSIYESPELQAEAERDYELKMKEQEQLAKDFERELEHRTLVYRKQQESEADRIRQELEKQHIRDVQFRQELADLAIENQKKQVDLEMRFAKRELDRQRRVARESLDRDKFQQQVQVEI",
+                  "midline": " VGEG   +VSRI GAS + ++ ++     EA RD E K +EQE L++ FE+ELE +T  YRKQQE E ++IR+ELEKQH+RDV+FR+EL +  IENQK+Q+DLE R+AK+EL+R+R   +  L+R KF   +QV +"
+                }
+              ]
+            },
+            {
+              "num": 74,
+              "description": [
+                {
+                  "id": "gb|WBQ85719.1|",
+                  "accession": "WBQ85719",
+                  "title": "CAHS 7b, partial [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 153,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 140.198,
+                  "score": 352,
+                  "evalue": 8.34265e-42,
+                  "identity": 71,
+                  "positive": 99,
+                  "query_from": 62,
+                  "query_to": 198,
+                  "hit_from": 4,
+                  "hit_to": 140,
+                  "align_len": 137,
+                  "gaps": 0,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "FVGEGLHVNVSRIMGASKQTSIYESPELQAEAERDYELKMKEQEQLAKDFERELEHRTLVYRKQQESEADRIRQELEKQHIRDVQFRQELADLAIENQKKQVDLEMRFAKRELDRQRRVARESLDRDKFQQQVQVEI",
+                  "midline": " VGEG   +VSRI GAS + ++ ++     EA RD E K +EQE L++ FE+ELE +T  YRKQQE E ++IR+ELEKQH+RDV+FR+EL +  IENQK+Q+DLE R+AK+EL+R+R   +  L+R KF   +QV +"
+                }
+              ]
+            },
+            {
+              "num": 75,
+              "description": [
+                {
+                  "id": "gb|XJQ68659.1|",
+                  "accession": "XJQ68659",
+                  "title": "CAHS5c [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 221,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 141.354,
+                  "score": 355,
+                  "evalue": 1.86476e-41,
+                  "identity": 83,
+                  "positive": 114,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 20,
+                  "hit_to": 186,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SSYTHSEATAPLIHPTPPIIATGTEGMAQDIVGHSFSASATRVTGQTATGVVHETPQTLEQARANQQKHDKEQEDIRRQAEKELEKKTEKYRKEAEEQAEKIRKEMEKQHHRDIEFRKEVVESAIDRQKREVELEADYAKKRLEHEKALAMDALEQSKLSTDIQVNM",
+                  "midline": "SSYTH++    + +   P I++   G+AQ++VG  F AS +R+TG +    V +T    E+AR + +   +EQE + RQ EKELE+KTE YRK+ E + EKIRKE+EKQH RD+EFRKE++E  I+ QKR+++LEA YAKK LE E+      LE+SK  TDIQVNM"
+                }
+              ]
+            },
+            {
+              "num": 76,
+              "description": [
+                {
+                  "id": "dbj|GAU88203.1|",
+                  "accession": "GAU88203",
+                  "title": "CAHS5 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 261,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 142.124,
+                  "score": 357,
+                  "evalue": 2.7612e-41,
+                  "identity": 77,
+                  "positive": 117,
+                  "query_from": 33,
+                  "query_to": 197,
+                  "hit_from": 70,
+                  "hit_to": 235,
+                  "align_len": 166,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "TNYTHTEVRVPQVSMPAPIIVTSASGLAEEMVGSGFTASASRVTGSSVEQMVQESPALHQKSLEEAERHDHELAKVTEKMDHKMEKKAEKYRKEAEKEADKIRKLMEKQHEKDVEFRKELVETSIEKQKKEIEIEAKHAKAELEHERQLALEALERSKMTSNVEVN",
+                  "midline": "++YTHT+V+V   ++ AP I +SA GLA+E+VG GF AS SR+TG+S E  V ++ A  +++  + E    E   ++ + + ++E+K E YRK+ E E +KIRK +EKQH +DVEFRKEL+E +IE QK++I++EA++AK ELE ER      LERSK  ++++VN"
+                }
+              ]
+            },
+            {
+              "num": 77,
+              "description": [
+                {
+                  "id": "gb|WBQ85679.1|",
+                  "accession": "WBQ85679",
+                  "title": "CAHS 1b [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 194,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 139.428,
+                  "score": 350,
+                  "evalue": 4.84721e-41,
+                  "identity": 75,
+                  "positive": 105,
+                  "query_from": 56,
+                  "query_to": 198,
+                  "hit_from": 30,
+                  "hit_to": 171,
+                  "align_len": 143,
+                  "gaps": 1,
+                  "qseq": "AGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SGIAEDLVG-GFTGSASRYTATTQELSMQPSDKLLQEAARDEAARSREAEAIAKAHERDLEKKTEAYRKEAEAEAEKIRKELEKQHERDVEFRKGLIDSAIERQKREVELEAKMAKRELDREAQVAKEALERSKLATNVEVNF",
+                  "midline": "+G+A++LVG GF  S SR T  + EL++  ++   +EA RD  A++RE E +++  E++LE+KTEAYRK+ E E EKIRKELEKQH RDVEFRK L++  IE QKR+++LEA+ AK+EL+RE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 78,
+              "description": [
+                {
+                  "id": "gb|WBQ85678.1|",
+                  "accession": "WBQ85678",
+                  "title": "CAHS 1a [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 145,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 137.502,
+                  "score": 345,
+                  "evalue": 6.67123e-41,
+                  "identity": 74,
+                  "positive": 102,
+                  "query_from": 58,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 140,
+                  "align_len": 141,
+                  "gaps": 1,
+                  "qseq": "LAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MAEDLVG-GFTGSAARYTATTGDLHVQPSEKLLQEAARDEATRARESDNIAKTHERELEKKTEAYRREAEAEAEKIRKELEKQHERDVEFRKGLIDSAIERQKREVDLESKMAKRELDREAQLAKEALERSKLATNVEVNF",
+                  "midline": "+A++LVG GF  S +R T  +G+L V  +E   +EA RD   +ARE + +++  E+ELE+KTEAYR++ E E EKIRKELEKQH RDVEFRK L++  IE QKR++DLE++ AK+EL+RE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 79,
+              "description": [
+                {
+                  "id": "gb|WBQ85726.1|",
+                  "accession": "WBQ85726",
+                  "title": "CAHS 8a [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 132,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 137.117,
+                  "score": 344,
+                  "evalue": 6.872e-41,
+                  "identity": 81,
+                  "positive": 94,
+                  "query_from": 84,
+                  "query_to": 196,
+                  "hit_from": 4,
+                  "hit_to": 116,
+                  "align_len": 113,
+                  "gaps": 0,
+                  "qseq": "IDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "IDMTQLDEEARRDYESKQKEQELLQQQFEKELERKTELYRKAQEAEADIIRKELEKQHIRDVEFRKELVEHAIENQKRQIDIESKYAKKELGRERSKARSMLERQKFHSDIQV",
+                  "midline": "ID     EEARRD E+K +EQELL +QFEKELERKTE YRK QE E + IRKELEKQH+RDVEFRKEL+E  IENQKRQID+E++YAKKEL RER+K + +LER KFH+DIQV"
+                }
+              ]
+            },
+            {
+              "num": 80,
+              "description": [
+                {
+                  "id": "gb|XJQ68656.1|",
+                  "accession": "XJQ68656",
+                  "title": "CAHS4a [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 261,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 140.584,
+                  "score": 353,
+                  "evalue": 1.09113e-40,
+                  "identity": 76,
+                  "positive": 117,
+                  "query_from": 33,
+                  "query_to": 197,
+                  "hit_from": 70,
+                  "hit_to": 235,
+                  "align_len": 166,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVN",
+                  "hseq": "TNYTHTEVRVPQVSMPAPIIVTSASGLAEEMVGSGFTASASRVTGSSVEQMVQESPALHQKSLEEAERHDHELAKVTEKMDHKMEKKAEKYRKEAEKEADKIRKLMEKQHEKDVEFRKDLVETSIEKQKKEIEIEAKHAKAELEHERQLALDALERSKMTSNVEVN",
+                  "midline": "++YTHT+V+V   ++ AP I +SA GLA+E+VG GF AS SR+TG+S E  V ++ A  +++  + E    E   ++ + + ++E+K E YRK+ E E +KIRK +EKQH +DVEFRK+L+E +IE QK++I++EA++AK ELE ER      LERSK  ++++VN"
+                }
+              ]
+            },
+            {
+              "num": 81,
+              "description": [
+                {
+                  "id": "gb|WBQ85722.1|",
+                  "accession": "WBQ85722",
+                  "title": "CAHS 7a [Mesobiotus radiatus]",
+                  "taxid": 2162953,
+                  "sciname": "Mesobiotus radiatus"
+                }
+              ],
+              "len": 158,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 137.117,
+                  "score": 344,
+                  "evalue": 1.40851e-40,
+                  "identity": 71,
+                  "positive": 97,
+                  "query_from": 70,
+                  "query_to": 198,
+                  "hit_from": 4,
+                  "hit_to": 132,
+                  "align_len": 129,
+                  "gaps": 0,
+                  "qseq": "SVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NIQRVMGGSQEVANYESPELAAEAQRDYEEKQKEVNLLAATFEKELERRTDAYRKQQEEQAELIRKELEKQHLRDVEFRQSLVGEAIENQKKQIDLEARYAKRDMDRQKRAAKESLERNKFQQEVQVNI",
+                  "midline": "++ R+ G S E+   ++     EA+RD E K +E  LL+  FEKELER+T+AYRKQQE + E IRKELEKQHLRDVEFR+ L+ + IENQK+QIDLEARYAK++++R++   K  LER+KF  ++QVN+"
+                }
+              ]
+            },
+            {
+              "num": 82,
+              "description": [
+                {
+                  "id": "ref|XP_055355640.1|",
+                  "accession": "XP_055355640",
+                  "title": "cytosolic-abundant heat soluble protein 86272-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 222,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 134.806,
+                  "score": 338,
+                  "evalue": 6.37057e-39,
+                  "identity": 82,
+                  "positive": 112,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 28,
+                  "hit_to": 207,
+                  "align_len": 181,
+                  "gaps": 16,
+                  "qseq": "SSYTHTD----------VKVNMPNLIAPF-----ISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SSSTHVDSDTLDTAVTRTTINAP-LIHPTTTAVSVNAVSGLAQELLGEGLTASVERVTAGARDEIIYETPEQLERKRDRDEKYYREKEKIREKHEKEIAKLTEDYREKTEKETAKIRKEMEKQHERDVEFRSKLVEDAIKRQKEELELEAKFAKKELERQRELALDALENSRMHTDISVNM",
+                  "midline": "SS TH D            +N P LI P      +++ +GLAQEL+GEG  ASV R+T  + +  + +T  + E  R   E   RE+E +  + EKE+ + TE YR++ E ET KIRKE+EKQH RDVEFR +L+E  I+ QK +++LEA++AKKELER+R      LE S+ HTDI VNM"
+                }
+              ]
+            },
+            {
+              "num": 83,
+              "description": [
+                {
+                  "id": "dbj|GAV01369.1|",
+                  "accession": "GAV01369",
+                  "title": "CAHS10 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 221,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 133.265,
+                  "score": 334,
+                  "evalue": 3.21616e-38,
+                  "identity": 81,
+                  "positive": 110,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 20,
+                  "hit_to": 186,
+                  "align_len": 167,
+                  "gaps": 1,
+                  "qseq": "SSYTHTDVKVNMPNLIAPFISSSA-GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SSYTHSEATAPLIHPTPPIIATGTEGMAQDIVGHGFAASATRVTSQTATGIVHETPQTLEQAHAYQQKHDKEQEDIRGQAEKELEKKTEKYRKEAEEQAEKIRKELEKQHHRDIEFRKEVVESAIDRQKREVELAADYAKKRLEHEKALAMDALEQSKLRTDIQVNM",
+                  "midline": "SSYTH++    + +   P I++   G+AQ++VG GF AS +R+T  +    V +T    E+A    +   +EQE +  Q EKELE+KTE YRK+ E + EKIRKELEKQH RD+EFRKE++E  I+ QKR+++L A YAKK LE E+      LE+SK  TDIQVNM"
+                }
+              ]
+            },
+            {
+              "num": 84,
+              "description": [
+                {
+                  "id": "gb|OQV21398.1|",
+                  "accession": "OQV21398",
+                  "title": "hypothetical protein BV898_04607 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 288,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 132.109,
+                  "score": 331,
+                  "evalue": 4.01514e-37,
+                  "identity": 76,
+                  "positive": 115,
+                  "query_from": 32,
+                  "query_to": 198,
+                  "hit_from": 74,
+                  "hit_to": 246,
+                  "align_len": 173,
+                  "gaps": 6,
+                  "qseq": "HSSYTHTDVKVN-MPNLIAPFISSSAG--LAQELVGE--GFQASVSRITGASGELTVIDTEAETEEARRDMEAKARE-QELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "HVTYTHTEAKSGPLIHTTHPVVLSSASGMLAHEIMEEQSGFMASATHVSGSEHGVAAAHESPELREQRLKDEAKYREKQDEIARKHDKHLEKVTEEYRKKTEAEAEKIRKELEKQYKRDIDYRKEMVDESVKRQKKELELEVKYAKKELDHERLLAKEALEQSKMHTDVLVNL",
+                  "midline": "H +YTHT+ K   + +   P + SSA   LA E++ E  GF AS + ++G+   +       E  E R   EAK RE Q+ ++R+ +K LE+ TE YRK+ E E EKIRKELEKQ+ RD+++RKE+++++++ QK++++LE +YAKKEL+ ER   K  LE+SK HTD+ VN+"
+                }
+              ]
+            },
+            {
+              "num": 85,
+              "description": [
+                {
+                  "id": "gb|WBQ85718.1|",
+                  "accession": "WBQ85718",
+                  "title": "CAHS 7a [Macrobiotus pallarii]",
+                  "taxid": 576299,
+                  "sciname": "Macrobiotus pallarii"
+                }
+              ],
+              "len": 157,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 128.257,
+                  "score": 321,
+                  "evalue": 4.19296e-37,
+                  "identity": 68,
+                  "positive": 95,
+                  "query_from": 67,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 132,
+                  "align_len": 132,
+                  "gaps": 0,
+                  "qseq": "FQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MHVNIARITNASQQQQIHESPEIAAEAQRDYVQKMKEQEQLAQEFERELEHRTIVYRKQQEAETERIRKELEKQHLRDVEFRQNLADLAVEQQKKQVDLETRYAKRELDRQRRMARDALERTKLSENIQVEI",
+                  "midline": "   +++RIT AS +  + ++     EA+RD   K +EQE L+++FE+ELE +T  YRKQQE ETE+IRKELEKQHLRDVEFR+ L +  +E QK+Q+DLE RYAK+EL+R+R   +  LER+K   +IQV +"
+                }
+              ]
+            },
+            {
+              "num": 86,
+              "description": [
+                {
+                  "id": "gb|WBQ85723.1|",
+                  "accession": "WBQ85723",
+                  "title": "CAHS 7a, partial [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 137,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 122.094,
+                  "score": 305,
+                  "evalue": 5.47251e-35,
+                  "identity": 63,
+                  "positive": 90,
+                  "query_from": 76,
+                  "query_to": 198,
+                  "hit_from": 2,
+                  "hit_to": 124,
+                  "align_len": 123,
+                  "gaps": 0,
+                  "qseq": "GASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "GASKQTSIYESPELQAEAERDYELKMKEQEQLAKDFERELEHRTLVYRKQQESEADRIRQELEKQHIRDVQFRQELADLAIENQKKQVDLEMRFAKRELDRQRRVARESLDRDKFQQQVQVEI",
+                  "midline": "GAS + ++ ++     EA RD E K +EQE L++ FE+ELE +T  YRKQQE E ++IR+ELEKQH+RDV+FR+EL +  IENQK+Q+DLE R+AK+EL+R+R   +  L+R KF   +QV +"
+                }
+              ]
+            },
+            {
+              "num": 87,
+              "description": [
+                {
+                  "id": "gb|WBQ85716.1|",
+                  "accession": "WBQ85716",
+                  "title": "CAHS 7b [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 149,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 121.709,
+                  "score": 304,
+                  "evalue": 1.02867e-34,
+                  "identity": 63,
+                  "positive": 90,
+                  "query_from": 76,
+                  "query_to": 198,
+                  "hit_from": 2,
+                  "hit_to": 124,
+                  "align_len": 123,
+                  "gaps": 0,
+                  "qseq": "GASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "GASKQTSIYESPELQAEAERDYELKMKEQEQLAKDFERELEHRTLVYRKQQESEADRIRQELEKQHIRDVQFRQELADLAIENQKKQVDLEMRFAKRELDRQRRVARESLDRDKFQQQVQVEI",
+                  "midline": "GAS + ++ ++     EA RD E K +EQE L++ FE+ELE +T  YRKQQE E ++IR+ELEKQH+RDV+FR+EL +  IENQK+Q+DLE R+AK+EL+R+R   +  L+R KF   +QV +"
+                }
+              ]
+            },
+            {
+              "num": 88,
+              "description": [
+                {
+                  "id": "pdb|9RKP|A",
+                  "accession": "9RKP_A",
+                  "title": "Chain A, Cytosolic-abundant heat soluble protein 94063 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                },
+                {
+                  "id": "pdb|9RKP|B",
+                  "accession": "9RKP_B",
+                  "title": "Chain B, Cytosolic-abundant heat soluble protein 94063 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 110,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 119.398,
+                  "score": 298,
+                  "evalue": 2.46715e-34,
+                  "identity": 66,
+                  "positive": 84,
+                  "query_from": 88,
+                  "query_to": 194,
+                  "hit_from": 4,
+                  "hit_to": 110,
+                  "align_len": 107,
+                  "gaps": 0,
+                  "qseq": "AETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDI",
+                  "hseq": "AMTEEARRDQERYRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIESTIDRQKREVDLEAKMAKRELDREGQLAKEALERSRLATNV",
+                  "midline": "A TEEARRD E   +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E TI+ QKR++DLEA+ AK+EL+RE    K  LERS+  T++"
+                }
+              ]
+            },
+            {
+              "num": 89,
+              "description": [
+                {
+                  "id": "gb|WBQ85680.1|",
+                  "accession": "WBQ85680",
+                  "title": "CAHS 1a, partial [Macrobiotus polonicus]",
+                  "taxid": 798217,
+                  "sciname": "Macrobiotus polonicus"
+                }
+              ],
+              "len": 138,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 120.168,
+                  "score": 300,
+                  "evalue": 3.42271e-34,
+                  "identity": 68,
+                  "positive": 91,
+                  "query_from": 39,
+                  "query_to": 175,
+                  "hit_from": 3,
+                  "hit_to": 138,
+                  "align_len": 137,
+                  "gaps": 1,
+                  "qseq": "DVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELE",
+                  "hseq": "DNKAVLRKLSERLLLFSANIADSLVG-GFTGSAARYTATTGDLSIQPSAKLQQEAAKDEEAHRREADAIARQHEKTLEHKTEEYRKQAEAEAEKIRKELEKQHERDIEFRKGLIDSAIDRQKKEVDLEAKMAKRELE",
+                  "midline": "D K  +  L    +  SA +A  LVG GF  S +R T  +G+L++  +    +EA +D EA  RE + ++RQ EK LE KTE YRKQ E E EKIRKELEKQH RD+EFRK L++  I+ QK+++DLEA+ AK+ELE"
+                }
+              ]
+            },
+            {
+              "num": 90,
+              "description": [
+                {
+                  "id": "gb|WBQ85688.1|",
+                  "accession": "WBQ85688",
+                  "title": "CAHS 2a [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 118.627,
+                  "score": 296,
+                  "evalue": 1.36166e-33,
+                  "identity": 65,
+                  "positive": 93,
+                  "query_from": 62,
+                  "query_to": 194,
+                  "hit_from": 2,
+                  "hit_to": 134,
+                  "align_len": 133,
+                  "gaps": 0,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDI",
+                  "hseq": "LVGEGFTASAVRASGESEQVTVAPSERQAEEARRDQERYQREKDAITERQKHSVENKAENYRKEAEQQAEKIRKELEKQHQRDVDFKEELVGEAIAAQKKQVDLEASMAKRQLDREGQAARDALEKSKMTTNV",
+                  "midline": "LVGEGF AS  R +G S ++TV  +E + EEARRD E   RE++ ++ + +  +E K E YRK+ E + EKIRKELEKQH RDV+F++EL+ + I  QK+Q+DLEA  AK++L+RE    +  LE+SK  T++"
+                }
+              ]
+            },
+            {
+              "num": 91,
+              "description": [
+                {
+                  "id": "gb|XJQ68662.1|",
+                  "accession": "XJQ68662",
+                  "title": "CAHS3a, partial [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 225,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 119.783,
+                  "score": 299,
+                  "evalue": 5.17269e-33,
+                  "identity": 67,
+                  "positive": 103,
+                  "query_from": 42,
+                  "query_to": 198,
+                  "hit_from": 32,
+                  "hit_to": 190,
+                  "align_len": 160,
+                  "gaps": 4,
+                  "qseq": "VNMPNL-IAPFISSSA--GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "INPPAIHLSPVLVSPGTMGPADEIVGHGLVASAACVS-ATATPFVFETAEQAEKSLKDREDYLREQEKISLEHEKKLEKLTDSYRKSTEEEAERIRKELEKQHERDVAFRKDVLNSTIDRQQKEVDLQVKYAKKQLEHEREMAIHALEEAKAQAEVHVQM",
+                  "midline": "+N P + ++P + S    G A E+VG G  AS + ++ A+    V +T  + E++ +D E   REQE +S + EK+LE+ T++YRK  E E E+IRKELEKQH RDV FRK+++  TI+ Q++++DL+ +YAKK+LE ER      LE +K   ++ V M"
+                }
+              ]
+            },
+            {
+              "num": 92,
+              "description": [
+                {
+                  "id": "gb|WBQ85677.1|",
+                  "accession": "WBQ85677",
+                  "title": "CAHS 1e [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 124,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 116.316,
+                  "score": 290,
+                  "evalue": 6.32366e-33,
+                  "identity": 62,
+                  "positive": 83,
+                  "query_from": 91,
+                  "query_to": 198,
+                  "hit_from": 9,
+                  "hit_to": 116,
+                  "align_len": 108,
+                  "gaps": 0,
+                  "qseq": "EEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QEAARDEAARSREAEAIAKAHERDLEKKTEAYRKEAEAEAEKIRKELEKQHERDVEFRKGLIDSAIERQKREVELEAKMAKRELDREAQVAKEALERSKLATNVEVNF",
+                  "midline": "+EA RD  A++RE E +++  E++LE+KTEAYRK+ E E EKIRKELEKQH RDVEFRK L++  IE QKR+++LEA+ AK+EL+RE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 93,
+              "description": [
+                {
+                  "id": "gb|WBQ85674.1|",
+                  "accession": "WBQ85674",
+                  "title": "CAHS 1d [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 124,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 116.316,
+                  "score": 290,
+                  "evalue": 7.43543e-33,
+                  "identity": 62,
+                  "positive": 83,
+                  "query_from": 91,
+                  "query_to": 198,
+                  "hit_from": 9,
+                  "hit_to": 116,
+                  "align_len": 108,
+                  "gaps": 0,
+                  "qseq": "EEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QEAARDEAARSREAEAIAKAHERDLEKKTEAYRKEAEAEAEKIRKELEKQHERDVEFRKGLIDSAIERQKREVELEAKMAKRELDREAQVAKEALERSKLATNVEVNF",
+                  "midline": "+EA RD  A++RE E +++  E++LE+KTEAYRK+ E E EKIRKELEKQH RDVEFRK L++  IE QKR+++LEA+ AK+EL+RE    K  LERSK  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 94,
+              "description": [
+                {
+                  "id": "dbj|GAU90929.1|",
+                  "accession": "GAU90929",
+                  "title": "CAHS7 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 268,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 120.168,
+                  "score": 300,
+                  "evalue": 8.94391e-33,
+                  "identity": 67,
+                  "positive": 103,
+                  "query_from": 42,
+                  "query_to": 198,
+                  "hit_from": 75,
+                  "hit_to": 233,
+                  "align_len": 160,
+                  "gaps": 4,
+                  "qseq": "VNMPNL-IAPFISSSA--GLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "INPPAIHLSPVLVSPGTMGPADEIVGHGLVASAACVS-ATATPFVFETAEQAEKSLKDREDYLREQEKISLEHEKKLEKLTDSYRKSTEEEAERIRKELEKQHERDVAFRKDVLNSTIDRQQKEVDLQVKYAKKQLEHEREMAIHALEEAKAQAEVHVQM",
+                  "midline": "+N P + ++P + S    G A E+VG G  AS + ++ A+    V +T  + E++ +D E   REQE +S + EK+LE+ T++YRK  E E E+IRKELEKQH RDV FRK+++  TI+ Q++++DL+ +YAKK+LE ER      LE +K   ++ V M"
+                }
+              ]
+            },
+            {
+              "num": 95,
+              "description": [
+                {
+                  "id": "gb|WBQ85675.1|",
+                  "accession": "WBQ85675",
+                  "title": "CAHS 1b [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 111,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 108.612,
+                  "score": 270,
+                  "evalue": 4.70746e-30,
+                  "identity": 56,
+                  "positive": 70,
+                  "query_from": 62,
+                  "query_to": 156,
+                  "hit_from": 1,
+                  "hit_to": 95,
+                  "align_len": 95,
+                  "gaps": 0,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTI",
+                  "hseq": "MVGSGFTASAARITGTSQEACVTATPQMQEQARKDEERYHREHDAIAQQHEKDLEKKTEAYRKQAEAEAEKIRKELEKQHARDVEFRKDIVDTTI",
+                  "midline": "+VG GF AS +RITG S E  V  T    E+AR+D E   RE + +++Q EK+LE+KTEAYRKQ E E EKIRKELEKQH RDVEFRK++++ TI"
+                }
+              ]
+            },
+            {
+              "num": 96,
+              "description": [
+                {
+                  "id": "gb|WBQ85672.1|",
+                  "accession": "WBQ85672",
+                  "title": "CAHS 1c [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                },
+                {
+                  "id": "gb|WBQ85676.1|",
+                  "accession": "WBQ85676",
+                  "title": "CAHS 1d [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 123,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 108.227,
+                  "score": 269,
+                  "evalue": 9.29123e-30,
+                  "identity": 56,
+                  "positive": 70,
+                  "query_from": 62,
+                  "query_to": 156,
+                  "hit_from": 1,
+                  "hit_to": 95,
+                  "align_len": 95,
+                  "gaps": 0,
+                  "qseq": "LVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTI",
+                  "hseq": "MVGSGFTASAARITGTSQEACVTATPQMQEQARKDEERYHREHDAIAQQHEKDLEKKTEAYRKQAEAEAEKIRKELEKQHARDVEFRKDIVDTTI",
+                  "midline": "+VG GF AS +RITG S E  V  T    E+AR+D E   RE + +++Q EK+LE+KTEAYRKQ E E EKIRKELEKQH RDVEFRK++++ TI"
+                }
+              ]
+            },
+            {
+              "num": 97,
+              "description": [
+                {
+                  "id": "gb|OQV21545.1|",
+                  "accession": "OQV21545",
+                  "title": "hypothetical protein BV898_04447 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 323,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 110.153,
+                  "score": 274,
+                  "evalue": 2.17376e-28,
+                  "identity": 58,
+                  "positive": 77,
+                  "query_from": 92,
+                  "query_to": 198,
+                  "hit_from": 10,
+                  "hit_to": 116,
+                  "align_len": 107,
+                  "gaps": 0,
+                  "qseq": "EARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "QAALDRQRRDREMEAVARRSEEEVAKKTEAYRKTAEAEAEKIRRELEKQHARDVEFRKDLVESAIDRQKREVDLEAKYAKTELEHERKLALEPWNRSKLESNIEVNF",
+                  "midline": "+A  D + + RE E ++R+ E+E+ +KTEAYRK  E E EKIR+ELEKQH RDVEFRK+L+E  I+ QKR++DLEA+YAK ELE ER        RSK  ++I+VN "
+                }
+              ]
+            },
+            {
+              "num": 98,
+              "description": [
+                {
+                  "id": "ref|XP_055348073.1|",
+                  "accession": "XP_055348073",
+                  "title": "cytosolic-abundant heat soluble protein 94205-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 352,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 108.612,
+                  "score": 270,
+                  "evalue": 1.09317e-27,
+                  "identity": 63,
+                  "positive": 99,
+                  "query_from": 36,
+                  "query_to": 198,
+                  "hit_from": 164,
+                  "hit_to": 326,
+                  "align_len": 166,
+                  "gaps": 6,
+                  "qseq": "THTDVKVNMPNLIAPFISS---SAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "THVHTEIRAP-LVAPPVAHVEVQGGFGD--LAAGFTGSSARYTATSGEVFVQPSPRALEEARRDSLSHQKEADSIARAHEQDLMKRSEKYQSETEAEALKIRKEMEKQHERDIAFRKSLIDSAVDRQIREVDLEARMAKRELLREAQIAKEQLDRASAATTVEVDL",
+                  "midline": "TH   ++  P L+AP ++      G     +  GF  S +R T  SGE+ V  +    EEARRD  +  +E + ++R  E++L +++E Y+ + E E  KIRKE+EKQH RD+ FRK L++  ++ Q R++DLEAR AK+EL RE    K  L+R+   T ++V++"
+                }
+              ]
+            },
+            {
+              "num": 99,
+              "description": [
+                {
+                  "id": "dbj|GAU95723.1|",
+                  "accession": "GAU95723",
+                  "title": "CAHS9 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 308,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 105.531,
+                  "score": 262,
+                  "evalue": 6.92106e-27,
+                  "identity": 67,
+                  "positive": 108,
+                  "query_from": 33,
+                  "query_to": 198,
+                  "hit_from": 117,
+                  "hit_to": 288,
+                  "align_len": 176,
+                  "gaps": 14,
+                  "qseq": "SSYTHTDV--KVNMP-NLIAPFI-SSSAGLAQELVGE--GFQASVSRITGASGELTVIDTEAETEEAR----RDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "SSHAHTTYTEAAELPIHTTHPIVLTSAGGVLHDVVSDHSSFGATAERVATHD----IVHDLQETPEARDKRLREEAKYQHEKDRIAREHEEHMAKVTGKYLEKTEHEAERIRKELEKQYKRDIDYRKELVEDSVKRQKQELELEAKFAKKELERERELAKAALELSKMHTDVQVNM",
+                  "midline": "SS+ HT       +P +   P + +S+ G+  ++V +   F A+  R+        ++    ET EAR    R+      E++ ++R+ E+ + + T  Y ++ E E E+IRKELEKQ+ RD+++RKEL+E +++ QK++++LEA++AKKELERER   K  LE SK HTD+QVNM"
+                }
+              ]
+            },
+            {
+              "num": 100,
+              "description": [
+                {
+                  "id": "gb|WBQ85731.1|",
+                  "accession": "WBQ85731",
+                  "title": "CAHS 8b [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 63,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 98.2117,
+                  "score": 243,
+                  "evalue": 1.56734e-26,
+                  "identity": 47,
+                  "positive": 54,
+                  "query_from": 137,
+                  "query_to": 196,
+                  "hit_from": 2,
+                  "hit_to": 61,
+                  "align_len": 60,
+                  "gaps": 0,
+                  "qseq": "LEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "LEKQHIRDVEFRKELVEHAIENQKRQIDIESRYAKKELERERTKARMLLERQKFHSDIQV",
+                  "midline": "LEKQH+RDVEFRKEL+E  IENQKRQID+E+RYAKKELERER K + +LER KFH+DIQV"
+                }
+              ]
+            },
+            {
+              "num": 101,
+              "description": [
+                {
+                  "id": "gb|WBQ85673.1|",
+                  "accession": "WBQ85673",
+                  "title": "CAHS 1a, partial [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 163,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 100.908,
+                  "score": 250,
+                  "evalue": 1.79132e-26,
+                  "identity": 59,
+                  "positive": 87,
+                  "query_from": 67,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 131,
+                  "align_len": 132,
+                  "gaps": 1,
+                  "qseq": "FQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "LAGSAARYT-ATSEVTFLPNRKLEEEARRDEIARQKEADNIARTHERDLLKRTEQYRQQAEAEAEKIRKELEKQHDKDIAFRKSLIDSAVTRQQREIDLEAKMAKKELLREAELAKENLEKTRAATSVEVDF",
+                  "midline": "   S +R T A+ E+T +      EEARRD  A+ +E + ++R  E++L ++TE YR+Q E E EKIRKELEKQH +D+ FRK L++  +  Q+R+IDLEA+ AKKEL RE    K  LE+++  T ++V+ "
+                }
+              ]
+            },
+            {
+              "num": 102,
+              "description": [
+                {
+                  "id": "gb|WBQ85729.1|",
+                  "accession": "WBQ85729",
+                  "title": "CAHS 8d [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 73,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 97.8265,
+                  "score": 242,
+                  "evalue": 2.48456e-26,
+                  "identity": 47,
+                  "positive": 54,
+                  "query_from": 137,
+                  "query_to": 196,
+                  "hit_from": 2,
+                  "hit_to": 61,
+                  "align_len": 60,
+                  "gaps": 0,
+                  "qseq": "LEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "LEKQHIRDVEFRKELVEHAIENQKRQIDIESRYAKKELERERTKARMLLERQKFHSDIQV",
+                  "midline": "LEKQH+RDVEFRKEL+E  IENQKRQID+E+RYAKKELERER K + +LER KFH+DIQV"
+                }
+              ]
+            },
+            {
+              "num": 103,
+              "description": [
+                {
+                  "id": "gb|XJQ68663.1|",
+                  "accession": "XJQ68663",
+                  "title": "CAHS5a, partial [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 244,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 100.908,
+                  "score": 250,
+                  "evalue": 1.49579e-25,
+                  "identity": 64,
+                  "positive": 107,
+                  "query_from": 33,
+                  "query_to": 195,
+                  "hit_from": 76,
+                  "hit_to": 244,
+                  "align_len": 173,
+                  "gaps": 14,
+                  "qseq": "SSYTHTDV--KVNMP-NLIAPFI-SSSAGLAQELVGE--GFQASVSRITGASGELTVIDTEAETEEAR----RDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQ",
+                  "hseq": "SSHAHTTYTEAAELPIHTTHPIVLTSAGGVLHDVVSDHSSFGATAERVATHD----IVHDLQETPEARDKRLREEAKYQQEKDRIAREHEEHMAKVTGKYLEKTEHEAERIRKELEKQYKRDIDYRKELVEDSVKRQKQELELEAKFAKKELERERDLAKAALEHSKMHTDVQ",
+                  "midline": "SS+ HT       +P +   P + +S+ G+  ++V +   F A+  R+        ++    ET EAR    R+     +E++ ++R+ E+ + + T  Y ++ E E E+IRKELEKQ+ RD+++RKEL+E +++ QK++++LEA++AKKELERER+  K  LE SK HTD+Q"
+                }
+              ]
+            },
+            {
+              "num": 104,
+              "description": [
+                {
+                  "id": "gb|WBQ85695.1|",
+                  "accession": "WBQ85695",
+                  "title": "CAHS 5b [Macrobiotus joannae]",
+                  "taxid": 947161,
+                  "sciname": "Macrobiotus joannae"
+                }
+              ],
+              "len": 117,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 92.4337,
+                  "score": 228,
+                  "evalue": 1.21102e-23,
+                  "identity": 48,
+                  "positive": 61,
+                  "query_from": 120,
+                  "query_to": 198,
+                  "hit_from": 3,
+                  "hit_to": 81,
+                  "align_len": 79,
+                  "gaps": 0,
+                  "qseq": "EAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EDYRKKTEQEAEKIRKEMEKQHERDIQFRKELMEKAIERQKEEIALETKYARKELERQREMAVDALDRTKNQTDVQVNI",
+                  "midline": "E YRK+ E E EKIRKE+EKQH RD++FRKELME+ IE QK +I LE +YA+KELER+R      L+R+K  TD+QVN+"
+                }
+              ]
+            },
+            {
+              "num": 105,
+              "description": [
+                {
+                  "id": "gb|WBQ85692.1|",
+                  "accession": "WBQ85692",
+                  "title": "CAHS 5a [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 131,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 92.4337,
+                  "score": 228,
+                  "evalue": 1.49503e-23,
+                  "identity": 48,
+                  "positive": 60,
+                  "query_from": 120,
+                  "query_to": 198,
+                  "hit_from": 3,
+                  "hit_to": 81,
+                  "align_len": 79,
+                  "gaps": 0,
+                  "qseq": "EAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EDYRKKTEQEAEKIRKEMEKQHERDIAFRKELMEKAIERQKEEIALEAKYARKELERQREMAVDALDRTKNQADVQVNL",
+                  "midline": "E YRK+ E E EKIRKE+EKQH RD+ FRKELME+ IE QK +I LEA+YA+KELER+R      L+R+K   D+QVN+"
+                }
+              ]
+            },
+            {
+              "num": 106,
+              "description": [
+                {
+                  "id": "gb|WBQ85694.1|",
+                  "accession": "WBQ85694",
+                  "title": "CAHS 5b [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 124,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 91.6633,
+                  "score": 226,
+                  "evalue": 2.39702e-23,
+                  "identity": 46,
+                  "positive": 61,
+                  "query_from": 120,
+                  "query_to": 198,
+                  "hit_from": 3,
+                  "hit_to": 81,
+                  "align_len": 79,
+                  "gaps": 0,
+                  "qseq": "EAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EEYRKKTEQEADKIRKEMEKQHERDIEFRKELMDKAIERQKEEIALEAKYARKELERQREMAMDALDKTKKQADVQVNL",
+                  "midline": "E YRK+ E E +KIRKE+EKQH RD+EFRKELM++ IE QK +I LEA+YA+KELER+R      L+++K   D+QVN+"
+                }
+              ]
+            },
+            {
+              "num": 107,
+              "description": [
+                {
+                  "id": "gb|WBQ85686.1|",
+                  "accession": "WBQ85686",
+                  "title": "CAHS 1a [Mesobiotus radiatus]",
+                  "taxid": 2162953,
+                  "sciname": "Mesobiotus radiatus"
+                }
+              ],
+              "len": 125,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 89.7373,
+                  "score": 221,
+                  "evalue": 1.59236e-22,
+                  "identity": 47,
+                  "positive": 69,
+                  "query_from": 103,
+                  "query_to": 198,
+                  "hit_from": 23,
+                  "hit_to": 118,
+                  "align_len": 96,
+                  "gaps": 0,
+                  "qseq": "EQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EQAAIAAAHQKELERLTEDYRKKAEAEALKVKQELEKQHSRDMNFRKELIDIAIERQRKEIDLESKLAKRNLEREAELAKSTLDRTRLATNVEVNF",
+                  "midline": "EQ  ++   +KELER TE YRK+ E E  K+++ELEKQH RD+ FRKEL++  IE Q+++IDLE++ AK+ LERE    K  L+R++  T+++VN "
+                }
+              ]
+            },
+            {
+              "num": 108,
+              "description": [
+                {
+                  "id": "gb|WBQ85715.1|",
+                  "accession": "WBQ85715",
+                  "title": "CAHS 7a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                }
+              ],
+              "len": 86,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 86.2705,
+                  "score": 212,
+                  "evalue": 1.04304e-21,
+                  "identity": 41,
+                  "positive": 51,
+                  "query_from": 137,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 62,
+                  "align_len": 62,
+                  "gaps": 0,
+                  "qseq": "LEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MEKQHFRDVEFRKELADVAIENQKKQIDLESRYAKRELDRQRQMARESLERSKFTQEIQVNL",
+                  "midline": "+EKQH RDVEFRKEL +  IENQK+QIDLE+RYAK+EL+R+R   +  LERSKF  +IQVN+"
+                }
+              ]
+            },
+            {
+              "num": 109,
+              "description": [
+                {
+                  "id": "gb|WBQ85706.1|",
+                  "accession": "WBQ85706",
+                  "title": "CAHS 6c [Paramacrobiotus areolatus]",
+                  "taxid": 697306,
+                  "sciname": "Paramacrobiotus areolatus"
+                }
+              ],
+              "len": 211,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 89.3521,
+                  "score": 220,
+                  "evalue": 1.55049e-21,
+                  "identity": 61,
+                  "positive": 101,
+                  "query_from": 33,
+                  "query_to": 197,
+                  "hit_from": 11,
+                  "hit_to": 174,
+                  "align_len": 171,
+                  "gaps": 13,
+                  "qseq": "SSYTHTDVK-VNMPN-LIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDT--EAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKF--HTDIQVN",
+                  "hseq": "SGYTYTDDKELVIPGPMLAPPIPS---VTHDLLAQGSGGTHAEIHASTNVDLLANTRLEQSPEEYNR---YRAR-VEALAQEHETDTAQKAAQYRGQVEADAELIRRTLERQHIRDIEFRKDLVESAVDRQQHEIQLEAEYAMRALEKEREAARNALEQAKMETHIDVKVD",
+                  "midline": "S YT+TD K + +P  ++AP I S   +  +L+ +G   + + I  ++    + +T  E   EE  R    +AR  E L+++ E +  +K   YR Q E + E IR+ LE+QH+RD+EFRK+L+E  ++ Q+ +I LEA YA + LE+ER   +  LE++K   H D++V+"
+                }
+              ]
+            },
+            {
+              "num": 110,
+              "description": [
+                {
+                  "id": "gb|WBQ85708.1|",
+                  "accession": "WBQ85708",
+                  "title": "CAHS 6a [Macrobiotus sp. 1 JF-2022a]",
+                  "taxid": 3003599,
+                  "sciname": "Macrobiotus sp. 1 JF-2022a"
+                }
+              ],
+              "len": 140,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 85.1149,
+                  "score": 209,
+                  "evalue": 1.39762e-20,
+                  "identity": 43,
+                  "positive": 64,
+                  "query_from": 105,
+                  "query_to": 198,
+                  "hit_from": 14,
+                  "hit_to": 107,
+                  "align_len": 94,
+                  "gaps": 0,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EELARQHEAEASAKASQYRQQVEQDAELIRKTLERQHIRDIEFRKDMVESAVDRQQHEIQLEAEYAMRALEKEREAARNALDQAKMQTNIDVNI",
+                  "midline": "E L+RQ E E   K   YR+Q E + E IRK LE+QH+RD+EFRK+++E  ++ Q+ +I LEA YA + LE+ER   +  L+++K  T+I VN+"
+                }
+              ]
+            },
+            {
+              "num": 111,
+              "description": [
+                {
+                  "id": "gb|WBQ85705.1|",
+                  "accession": "WBQ85705",
+                  "title": "CAHS 6d [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 176,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 84.7297,
+                  "score": 208,
+                  "evalue": 4.59542e-20,
+                  "identity": 52,
+                  "positive": 82,
+                  "query_from": 76,
+                  "query_to": 197,
+                  "hit_from": 12,
+                  "hit_to": 141,
+                  "align_len": 130,
+                  "gaps": 8,
+                  "qseq": "GASGEL---TVIDTEAETEEARRDMEAKAREQ---ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKF--HTDIQVN",
+                  "hseq": "GTSAEIHASTNVDLLANAQLAGQSPEEYARYRAGVEQLARQHEVETAQKADAYRHQVEADAELIRRTLERQHVRDIEFRKDMVSTAVDRQQQEIKMEAEYALKTLEQERLAAERALDQAKMETHIDVKVD",
+                  "midline": "G S E+   T +D  A  + A +  E  AR +   E L+RQ E E  +K +AYR Q E + E IR+ LE+QH+RD+EFRK+++   ++ Q+++I +EA YA K LE+ER   +R L+++K   H D++V+"
+                }
+              ]
+            },
+            {
+              "num": 112,
+              "description": [
+                {
+                  "id": "gb|WBQ85701.1|",
+                  "accession": "WBQ85701",
+                  "title": "CAHS 6a [Acutuncus antarcticus]",
+                  "taxid": 467037,
+                  "sciname": "Acutuncus antarcticus"
+                }
+              ],
+              "len": 201,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 84.3445,
+                  "score": 207,
+                  "evalue": 1.11028e-19,
+                  "identity": 55,
+                  "positive": 82,
+                  "query_from": 66,
+                  "query_to": 198,
+                  "hit_from": 29,
+                  "hit_to": 167,
+                  "align_len": 139,
+                  "gaps": 6,
+                  "qseq": "GFQASVSRITGASGEL-TVIDTEAETEEARRDMEAKAREQ-----ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "GMTQSMHLTGGASAEIHATTDVNLATESQLKDMGPEEYERYRMKVESLARQQELELSQKASTYRNQVEKDAELIRQTLERQHIRDIEFRKDMVEASVDRQQQEIQLEAEYAMRTLENERAAAQAALEQAKMSSHIDVNI",
+                  "midline": "G   S+    GAS E+    D    TE   +DM  +  E+     E L+RQ E EL +K   YR Q E + E IR+ LE+QH+RD+EFRK+++E +++ Q+++I LEA YA + LE ER   +  LE++K  + I VN+"
+                }
+              ]
+            },
+            {
+              "num": 113,
+              "description": [
+                {
+                  "id": "ref|XP_055337186.1|",
+                  "accession": "XP_055337186",
+                  "title": "cytosolic-abundant heat soluble protein 89226-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 533,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 87.4261,
+                  "score": 215,
+                  "evalue": 1.44971e-19,
+                  "identity": 56,
+                  "positive": 102,
+                  "query_from": 30,
+                  "query_to": 198,
+                  "hit_from": 328,
+                  "hit_to": 496,
+                  "align_len": 173,
+                  "gaps": 8,
+                  "qseq": "VEH--SSYTHT-DVKVNMPN-LIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MEHVRSGVTYTNDKEIIIPGPMVAPPIPS---VTHDLLAQGSGGTSAEIHASTNIDLLANTQLQGQSPEEYERYRARIEDL-AREHEMDTAQKAAMYRSQVEADAELIRRTLERQHIRDIEFRKDMVESAVDRQQHEIQLEAEYAMRALEKEREAARQALEQAKMETHIDVKV",
+                  "midline": "+EH  S  T+T D ++ +P  ++AP I S   +  +L+ +G   + + I  ++    + +T+ + +        +AR ++L +R+ E +  +K   YR Q E + E IR+ LE+QH+RD+EFRK+++E  ++ Q+ +I LEA YA + LE+ER   ++ LE++K  T I V +"
+                }
+              ]
+            },
+            {
+              "num": 114,
+              "description": [
+                {
+                  "id": "gb|WBQ85707.1|",
+                  "accession": "WBQ85707",
+                  "title": "CAHS 6b [Macrobiotus polonicus]",
+                  "taxid": 798217,
+                  "sciname": "Macrobiotus polonicus"
+                },
+                {
+                  "id": "gb|WBQ85709.1|",
+                  "accession": "WBQ85709",
+                  "title": "CAHS 6a [Macrobiotus polonicus]",
+                  "taxid": 798217,
+                  "sciname": "Macrobiotus polonicus"
+                }
+              ],
+              "len": 208,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 83.5741,
+                  "score": 205,
+                  "evalue": 2.32215e-19,
+                  "identity": 58,
+                  "positive": 95,
+                  "query_from": 30,
+                  "query_to": 196,
+                  "hit_from": 6,
+                  "hit_to": 172,
+                  "align_len": 171,
+                  "gaps": 8,
+                  "qseq": "VEH--SSYTHTDVKV-NMPN-LIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "LEHVRSGITYTDNKMMTVPGPMLAPPIQSGT---SELLAQGSGGTSAEIHASTNVDLLTNVNMDTM-APEEYERYRQRVEDLAAQHASESAEKAAQYRNQVEQDAELIRRTLERQHIRDIEFRKDMVESAVDRQQHEIQLEAEYAMRALEKEREAARNALDQAKMQTNIDV",
+                  "midline": "+EH  S  T+TD K+  +P  ++AP I S      EL+ +G   + + I  ++    + +   +T  A  + E   +  E L+ Q   E   K   YR Q E + E IR+ LE+QH+RD+EFRK+++E  ++ Q+ +I LEA YA + LE+ER   +  L+++K  T+I V"
+                }
+              ]
+            },
+            {
+              "num": 115,
+              "description": [
+                {
+                  "id": "sp|P0CU47.2|",
+                  "accession": "P0CU47",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 89226; Short=CAHS 89226; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS 89226; Short=TDP CAHS 89226 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 414,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 85.5001,
+                  "score": 210,
+                  "evalue": 5.94118e-19,
+                  "identity": 42,
+                  "positive": 64,
+                  "query_from": 105,
+                  "query_to": 198,
+                  "hit_from": 288,
+                  "hit_to": 381,
+                  "align_len": 94,
+                  "gaps": 0,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EALARIHEDETSRKAAAYRNAVEADAELIRQTLERQHMRDIEFRKDLVESSVDRQQQEIRLEAEYAMRALEQERVNARAALDQAMASTNIDVNI",
+                  "midline": "E L+R  E E  RK  AYR   E + E IR+ LE+QH+RD+EFRK+L+E +++ Q+++I LEA YA + LE+ER   +  L+++   T+I VN+"
+                }
+              ]
+            },
+            {
+              "num": 116,
+              "description": [
+                {
+                  "id": "sp|J7M3T1.1|",
+                  "accession": "J7M3T1",
+                  "title": "RecName: Full=Cytosolic-abundant heat soluble protein 3; Short=CAHS3; AltName: Full=Tardigrade-specific intrinsically disordered protein CAHS3; Short=TDP CAHS3 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|BAM37960.1|",
+                  "accession": "BAM37960",
+                  "title": "cytosolic abundant heat soluble protein 3 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                },
+                {
+                  "id": "dbj|GAV06214.1|",
+                  "accession": "GAV06214",
+                  "title": "CAHS3 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 303,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 83.1889,
+                  "score": 204,
+                  "evalue": 1.40668e-18,
+                  "identity": 61,
+                  "positive": 92,
+                  "query_from": 39,
+                  "query_to": 198,
+                  "hit_from": 110,
+                  "hit_to": 260,
+                  "align_len": 165,
+                  "gaps": 19,
+                  "qseq": "DVKVNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDM--EAKAREQ---ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "NLTVAAPNIAAPIHSN---LDLNLGG-----------GARAEITAGTTVDLSKIQRKDLGPEEYARYKAKVEQLARQDEQDAGMRAAQYREEVERDAELIRQILERQHIRDLEFRKEMVENQVNRQEREIQLEAEYAMRALELERNAAKEALESAKAQTNVNVKV",
+                  "midline": "++ V  PN+ AP  S+   L   L G           GA  E+T   T   ++  R+D+  E  AR +   E L+RQ E++   +   YR++ E + E IR+ LE+QH+RD+EFRKE++E  +  Q+R+I LEA YA + LE ERN  K  LE +K  T++ V +"
+                }
+              ]
+            },
+            {
+              "num": 117,
+              "description": [
+                {
+                  "id": "gb|OQV21656.1|",
+                  "accession": "OQV21656",
+                  "title": "hypothetical protein BV898_04554 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 68,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 75.0998,
+                  "score": 183,
+                  "evalue": 1.45002e-17,
+                  "identity": 42,
+                  "positive": 51,
+                  "query_from": 90,
+                  "query_to": 155,
+                  "hit_from": 2,
+                  "hit_to": 67,
+                  "align_len": 66,
+                  "gaps": 0,
+                  "qseq": "TEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQT",
+                  "hseq": "TEEGRSRSRALRQEQESIAKQQEREMEKKTEAYRKTAEAEAEKIRKELEKQHARDVEFRKDLIEST",
+                  "midline": "TEE R    A  +EQE +++Q E+E+E+KTEAYRK  E E EKIRKELEKQH RDVEFRK+L+E T"
+                }
+              ]
+            },
+            {
+              "num": 118,
+              "description": [
+                {
+                  "id": "gb|WBQ85699.1|",
+                  "accession": "WBQ85699",
+                  "title": "CAHS 5a [Macrobiotus sp. 2 JF-2022a]",
+                  "taxid": 3003600,
+                  "sciname": "Macrobiotus sp. 2 JF-2022a"
+                }
+              ],
+              "len": 66,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 74.7146,
+                  "score": 182,
+                  "evalue": 1.72059e-17,
+                  "identity": 37,
+                  "positive": 48,
+                  "query_from": 137,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 62,
+                  "align_len": 62,
+                  "gaps": 0,
+                  "qseq": "LEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MEKQHERDIAFRKELMDKAIERQKEEIALEAKYARKELERQREMAVNALDRSKKQTDVQVNI",
+                  "midline": "+EKQH RD+ FRKELM++ IE QK +I LEA+YA+KELER+R      L+RSK  TD+QVN+"
+                }
+              ]
+            },
+            {
+              "num": 119,
+              "description": [
+                {
+                  "id": "gb|WBQ85702.1|",
+                  "accession": "WBQ85702",
+                  "title": "CAHS 6b [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 209,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 77.411,
+                  "score": 189,
+                  "evalue": 4.15715e-17,
+                  "identity": 38,
+                  "positive": 61,
+                  "query_from": 105,
+                  "query_to": 196,
+                  "hit_from": 80,
+                  "hit_to": 171,
+                  "align_len": 92,
+                  "gaps": 0,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "EALAREHEMDTAQRAAMYRNQVEADAELIRRTLERQQIRDIEFRQKMVETSVDRQQHEIQLEAEYAMRALEKEREAASRALEQAKAQTHIDV",
+                  "midline": "E L+R+ E +  ++   YR Q E + E IR+ LE+Q +RD+EFR++++E +++ Q+ +I LEA YA + LE+ER    R LE++K  T I V"
+                }
+              ]
+            },
+            {
+              "num": 120,
+              "description": [
+                {
+                  "id": "gb|XJQ68664.1|",
+                  "accession": "XJQ68664",
+                  "title": "CAHS6d [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 289,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 78.1814,
+                  "score": 191,
+                  "evalue": 7.38418e-17,
+                  "identity": 61,
+                  "positive": 93,
+                  "query_from": 33,
+                  "query_to": 196,
+                  "hit_from": 87,
+                  "hit_to": 244,
+                  "align_len": 172,
+                  "gaps": 22,
+                  "qseq": "SSYTHTDVK---VNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDM--EAKAREQ---ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "TGYTYTEDKALTVAAPQLAQPIHST---LDLQLGG-----------GASAEIHAGTTMDLTQMQRKDLGPEEYARYKAKVEALAAKDERDAGKRAAMYREEVERDAELIRQILERQHIRDLEFRKEMIEHQVNRQEREIQLEAEYAMRALELERKAAREALEEAKAQTAVDV",
+                  "midline": "+ YT+T+ K   V  P L  P  S+   L  +L G           GAS E+    T   T+  R+D+  E  AR +   E L+ + E++  ++   YR++ E + E IR+ LE+QH+RD+EFRKE++E  +  Q+R+I LEA YA + LE ER   +  LE +K  T + V"
+                }
+              ]
+            },
+            {
+              "num": 121,
+              "description": [
+                {
+                  "id": "dbj|GAV06915.1|",
+                  "accession": "GAV06915",
+                  "title": "CAHS14 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 413,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 78.9518,
+                  "score": 193,
+                  "evalue": 1.11666e-16,
+                  "identity": 40,
+                  "positive": 64,
+                  "query_from": 105,
+                  "query_to": 197,
+                  "hit_from": 274,
+                  "hit_to": 368,
+                  "align_len": 95,
+                  "gaps": 2,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKF--HTDIQVN",
+                  "hseq": "EALAREDEREAGLRAAEYRTEVERDAETIRQILERQHIRDLEFRREMIEHQVDRQEREIQLEAEYAMRALEMERQAARKALETAKAQTHVDVRVD",
+                  "midline": "E L+R+ E+E   +   YR + E + E IR+ LE+QH+RD+EFR+E++E  ++ Q+R+I LEA YA + LE ER   ++ LE +K   H D++V+"
+                }
+              ]
+            },
+            {
+              "num": 122,
+              "description": [
+                {
+                  "id": "gb|XJQ68665.1|",
+                  "accession": "XJQ68665",
+                  "title": "CAHS6a [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 314,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 77.7962,
+                  "score": 190,
+                  "evalue": 1.32149e-16,
+                  "identity": 39,
+                  "positive": 64,
+                  "query_from": 105,
+                  "query_to": 197,
+                  "hit_from": 175,
+                  "hit_to": 269,
+                  "align_len": 95,
+                  "gaps": 2,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKF--HTDIQVN",
+                  "hseq": "EALAREDERDAGLRAAEYRTEVERDAETIRQILERQHIRDLEFRREMIEHQVDRQEREIQLEAEYAMRALEMERQAARKALETAKAQTHVDVRVD",
+                  "midline": "E L+R+ E++   +   YR + E + E IR+ LE+QH+RD+EFR+E++E  ++ Q+R+I LEA YA + LE ER   ++ LE +K   H D++V+"
+                }
+              ]
+            },
+            {
+              "num": 123,
+              "description": [
+                {
+                  "id": "dbj|GAV02176.1|",
+                  "accession": "GAV02176",
+                  "title": "CAHS11 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 403,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 77.411,
+                  "score": 189,
+                  "evalue": 3.30311e-16,
+                  "identity": 60,
+                  "positive": 93,
+                  "query_from": 33,
+                  "query_to": 196,
+                  "hit_from": 201,
+                  "hit_to": 358,
+                  "align_len": 172,
+                  "gaps": 22,
+                  "qseq": "SSYTHTDVK---VNMPNLIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDM--EAKAREQ---ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQV",
+                  "hseq": "TGYTYTEDKALTVAAPQLAQPIHTT---LDLQLGG-----------GASAEIHAGTTVDLTQMQRKDLGPEEYARYKAKVEALAAKDERDAGKRAAMYREEVERDAELIRQILERQHIRDLEFRKEMIEHQVNRQEREIQLEAEYAMRALELERKAAREALEEAKAQTAVDV",
+                  "midline": "+ YT+T+ K   V  P L  P  ++   L  +L G           GAS E+    T   T+  R+D+  E  AR +   E L+ + E++  ++   YR++ E + E IR+ LE+QH+RD+EFRKE++E  +  Q+R+I LEA YA + LE ER   +  LE +K  T + V"
+                }
+              ]
+            },
+            {
+              "num": 124,
+              "description": [
+                {
+                  "id": "gb|WBQ85703.1|",
+                  "accession": "WBQ85703",
+                  "title": "CAHS 6e [Paramacrobiotus richtersi]",
+                  "taxid": 697321,
+                  "sciname": "Paramacrobiotus richtersi"
+                }
+              ],
+              "len": 122,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 70.4774,
+                  "score": 171,
+                  "evalue": 2.66479e-15,
+                  "identity": 34,
+                  "positive": 53,
+                  "query_from": 122,
+                  "query_to": 198,
+                  "hit_from": 10,
+                  "hit_to": 86,
+                  "align_len": 77,
+                  "gaps": 0,
+                  "qseq": "YRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "YRNQVEADAELIRRTLERQQIRDIEFRQKMVETSVDRQQHEIQLEAEYAMRALEKEREAASRALEQAKAQTHIDVRV",
+                  "midline": "YR Q E + E IR+ LE+Q +RD+EFR++++E +++ Q+ +I LEA YA + LE+ER    R LE++K  T I V +"
+                }
+              ]
+            },
+            {
+              "num": 125,
+              "description": [
+                {
+                  "id": "dbj|GAV06916.1|",
+                  "accession": "GAV06916",
+                  "title": "CAHS15 [Ramazzottius varieornatus]",
+                  "taxid": 947166,
+                  "sciname": "Ramazzottius varieornatus"
+                }
+              ],
+              "len": 527,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 69.3218,
+                  "score": 168,
+                  "evalue": 2.61721e-13,
+                  "identity": 39,
+                  "positive": 60,
+                  "query_from": 105,
+                  "query_to": 197,
+                  "hit_from": 390,
+                  "hit_to": 484,
+                  "align_len": 95,
+                  "gaps": 2,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKF--HTDIQVN",
+                  "hseq": "EALARRDERETGLMAAEYRNEVERDAELIRQILERQHIRDLEFRKEMIEKQVNRQEEEIQLETEYALRALELERQAAREALETAKAQTHVDVRVD",
+                  "midline": "E L+R+ E+E       YR + E + E IR+ LE+QH+RD+EFRKE++E+ +  Q+ +I LE  YA + LE ER   +  LE +K   H D++V+"
+                }
+              ]
+            },
+            {
+              "num": 126,
+              "description": [
+                {
+                  "id": "ref|XP_055347892.1|",
+                  "accession": "XP_055347892",
+                  "title": "cytosolic-abundant heat soluble protein 2-like [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 124,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 65.0846,
+                  "score": 157,
+                  "evalue": 3.09707e-13,
+                  "identity": 34,
+                  "positive": 45,
+                  "query_from": 115,
+                  "query_to": 172,
+                  "hit_from": 66,
+                  "hit_to": 123,
+                  "align_len": 58,
+                  "gaps": 0,
+                  "qseq": "LERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKK",
+                  "hseq": "LKAKTEMYRTEAEQQAEKIPKEVEKQHGRDVGFRQDLVSETIAAQKKQVDLEAQLAKK",
+                  "midline": "L+ KTE YR + E + EKI KE+EKQH RDV FR++L+ +TI  QK+Q+DLEA+ AKK"
+                }
+              ]
+            },
+            {
+              "num": 127,
+              "description": [
+                {
+                  "id": "gb|XJQ68666.1|",
+                  "accession": "XJQ68666",
+                  "title": "CAHS6b [Ramazzottius claudii]",
+                  "taxid": 2793087,
+                  "sciname": "Ramazzottius claudii"
+                }
+              ],
+              "len": 406,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 67.3958,
+                  "score": 163,
+                  "evalue": 1.11907e-12,
+                  "identity": 37,
+                  "positive": 56,
+                  "query_from": 105,
+                  "query_to": 192,
+                  "hit_from": 263,
+                  "hit_to": 350,
+                  "align_len": 88,
+                  "gaps": 0,
+                  "qseq": "ELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHT",
+                  "hseq": "EALARRDERETGLMAAEYRNEVERDAELIRQILERQHIRDLEFRQEMIEKQVNRQEEEIQLEAEYALRALELERQAAREALETAKAQT",
+                  "midline": "E L+R+ E+E       YR + E + E IR+ LE+QH+RD+EFR+E++E+ +  Q+ +I LEA YA + LE ER   +  LE +K  T"
+                }
+              ]
+            },
+            {
+              "num": 128,
+              "description": [
+                {
+                  "id": "gb|OQV21655.1|",
+                  "accession": "OQV21655",
+                  "title": "hypothetical protein BV898_04553 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 204,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 60.077,
+                  "score": 144,
+                  "evalue": 1.09091e-10,
+                  "identity": 30,
+                  "positive": 50,
+                  "query_from": 17,
+                  "query_to": 83,
+                  "hit_from": 20,
+                  "hit_to": 87,
+                  "align_len": 68,
+                  "gaps": 1,
+                  "qseq": "NNGqqqeqqekkeVEHSSYTHTDVKVNMPNLIAPFISS-SAGLAQELVGEGFQASVSRITGASGELTV",
+                  "hseq": "NSGHADVKKQQQQVEHTEFTHTEVKAPLIHPAPPIISTGAAGLAEEIVGQGFTASAARISGGSAEVHV",
+                  "midline": "N+G    ++++++VEH+ +THT+VK  + +   P IS+ +AGLA+E+VG+GF AS +RI+G S E+ V"
+                }
+              ]
+            },
+            {
+              "num": 129,
+              "description": [
+                {
+                  "id": "gb|OQV16865.1|",
+                  "accession": "OQV16865",
+                  "title": "hypothetical protein BV898_09037 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 90,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 54.6842,
+                  "score": 130,
+                  "evalue": 1.23613e-09,
+                  "identity": 24,
+                  "positive": 42,
+                  "query_from": 142,
+                  "query_to": 198,
+                  "hit_from": 1,
+                  "hit_to": 57,
+                  "align_len": 57,
+                  "gaps": 0,
+                  "qseq": "LRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "MRDIEFRKDLVESSVDRQQQEIRLEAEYAMRALEQERVNARAALDQAMASTNIDVNI",
+                  "midline": "+RD+EFRK+L+E +++ Q+++I LEA YA + LE+ER   +  L+++   T+I VN+"
+                }
+              ]
+            },
+            {
+              "num": 130,
+              "description": [
+                {
+                  "id": "ref|XP_055344043.1|",
+                  "accession": "XP_055344043",
+                  "title": "uncharacterized protein LOC129592102 [Paramacrobiotus metropolitanus]",
+                  "taxid": 2943436,
+                  "sciname": "Paramacrobiotus metropolitanus"
+                }
+              ],
+              "len": 354,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 52.7582,
+                  "score": 125,
+                  "evalue": 9.28022e-08,
+                  "identity": 37,
+                  "positive": 57,
+                  "query_from": 103,
+                  "query_to": 198,
+                  "hit_from": 226,
+                  "hit_to": 315,
+                  "align_len": 96,
+                  "gaps": 6,
+                  "qseq": "EQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "EIEASGRSDDMELEKKTDSYRKDAKEEAELIRKELEKQDERP----KKIFGKAI--GRHPLEQETKYAKKEQQREHHLTEESLDKSRVATNIDASM",
+                  "midline": "E E   R  + ELE+KT++YRK  + E E IRKELEKQ  R     K++  + I   +  ++ E +YAKKE +RE +  +  L++S+  T+I  +M"
+                }
+              ]
+            },
+            {
+              "num": 131,
+              "description": [
+                {
+                  "id": "gb|OQV18382.1|",
+                  "accession": "OQV18382",
+                  "title": "hypothetical protein BV898_07586 [Hypsibius exemplaris]",
+                  "taxid": 2072580,
+                  "sciname": "Hypsibius exemplaris"
+                }
+              ],
+              "len": 162,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 47.3654,
+                  "score": 111,
+                  "evalue": 1.71856e-06,
+                  "identity": 46,
+                  "positive": 76,
+                  "query_from": 47,
+                  "query_to": 198,
+                  "hit_from": 2,
+                  "hit_to": 114,
+                  "align_len": 152,
+                  "gaps": 39,
+                  "qseq": "LIAPFISSSAGLAQELVGEGFQASVSRITGASGELTVIDTEAETEEARRDMEAKAREQELLSRQFEKELERKTEAYRKQQEVETEKIRKELEKQHLRDVEFRKELMEQTIENQKRQIDLEARYAKKELERERNKVKRVLERSKFHTDIQVNM",
+                  "hseq": "LITP------NLAENLVGDSQTASFARIISTSNDVTIPDL---SYQACLDEEKKRKELAEL---------QMTNAYKT--EAQTDQYRKE---------------MKET----RKQIDVEAKFAQKELDREGRIAESALDQSRLQTIAEVSL",
+                  "midline": "LI P       LA+ LVG+   AS +RI   S ++T+ D    + +A  D E K +E   L         + T AY+   E +T++ RKE               M++T    ++QID+EA++A+KEL+RE    +  L++S+  T  +V++"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 72291,
+            "db_len": 30538412,
+            "hsp_len": 102,
+            "eff_space": 2826097060,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+}
